@@ -712,7 +712,7 @@
         },
         {
           "says": "First without it. Mist the palm of your hand, warm and slow, with a finger on the screen while the air lasts.",
-          "blow": {"seconds": 3, "times": 2}
+          "blow": {"seconds": 3, "times": 2, "air": true}
         },
         {
           "says": "One of these airs makes it sing. Which one?",
@@ -2846,7 +2846,7 @@
         {"says": "The same, with the crack of the thumb. This is high A.", "find": {"notes": [93]}},
         {
           "says": "The tongue helps: instead of “too”, say “tee”. The air goes thinner and faster.",
-          "blow": {"seconds": 3, "times": 3, "note": 93}
+          "blow": {"seconds": 3, "times": 3, "note": 93, "exact": true}
         },
         {
           "says": "It sounds, and at once it falls to the low one.",
@@ -2890,7 +2890,7 @@
             "why": "Ear above all: if it is in tune with the others, it is right."
           }
         },
-        {"says": "Thin crack, thin air, “tee”.", "blow": {"seconds": 2, "times": 3, "note": 92}},
+        {"says": "Thin crack, thin air, “tee”.", "blow": {"seconds": 2, "times": 3, "note": 92, "exact": true}},
         {"says": "From A down to it, and back. Slowly.", "tune": {"music": "A5:2 G#5:2 | A5:4", "bpm": 48}},
         {"says": "The same with E as neighbour.", "tune": {"music": "E5:2 G#5:2 | A5:4", "bpm": 48}},
         {"says": "Without help.", "find": {"notes": [92, 93, 92], "hidden": true}},
@@ -2969,7 +2969,7 @@
             "why": "A few times each day, and rest. Ears get tired too."
           }
         },
-        {"says": "Two high Bs are enough for today.", "blow": {"seconds": 1, "times": 2, "note": 95}},
+        {"says": "Two high Bs are enough for today.", "blow": {"seconds": 1, "times": 2, "note": 95, "exact": true}},
         {"says": "The highest stair there is, slowly.", "tune": {"music": "G5 A5 B5 C6 | C6 B5 A5 G5", "bpm": 54}}
       ],
       "notes": [73, 94, 95, 96]
@@ -3023,7 +3023,7 @@
         },
         {
           "says": "If your hands are cold, or your heart runs: a slow breath, and a long one out.",
-          "blow": {"seconds": 5, "times": 2}
+          "blow": {"seconds": 5, "times": 2, "air": true}
         },
         {
           "says": "Dress rehearsal! And then, go and look for your audience.",
