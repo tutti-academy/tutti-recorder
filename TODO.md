@@ -14,10 +14,11 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 
 ## Not there yet
 
-- [ ] More songs with only three, four or five notes: the first weeks need many, and there are few
+- [ ] More songs with only four notes, B to C: there are three
 - [ ] **Baroque music**: a second part of the course for the Baroque recorder, with easy pieces of Hotteterre, Van Eyck, Telemann… It needs somebody who knows that music
 - [ ] The alto recorder, which is another instrument with other notes: it would be another teacher
-- [ ] Two voices, to play with the person at the next desk
+- [ ] More pieces in two voices, to play with the person at the next desk: there are few rounds and duets
+- [ ] Two and three recorders at once, for a whole class
 - [ ] A recording of a real recorder. The voice of the guide is made with numbers
 - [ ] Recordings of children playing, with their squeaks, to see how well the app listens. Only with the permission of their families
 - [ ] Drawings for the lessons: both hands on the recorder, the soft part of the finger over the hole, the crack of the thumb
@@ -26,5 +27,5 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 
 ## For schools
 
-- [ ] Do you use another list of songs in your country or your region? Tell us which ones. They have to be traditional, or by somebody who died long enough ago, or be given with permission
+- [ ] Do you use another list of songs in your country or your region? Tell us which ones. *Campana sobre campana*, *Gatatumba* and *Tres hojitas* are taken here as traditional: if you know who wrote one, tell us. They have to be traditional, or by somebody who died long enough ago, or be given with permission
 - [ ] What does a class of twenty-five need, that one student at home does not?

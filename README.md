@@ -15,8 +15,10 @@ He is made for school: the soprano recorder that nearly everybody has had in the
 
 ## What is in it
 
-- **Thirteen units**, from B, A and G to a small concert, with fifty-eight songs and dances.
+- **Nineteen units**, from B, A and G to a small concert, with about a hundred and fifty pieces: songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes by Mozart, Verdi or Beethoven that everybody plays at secondary school. From the first day there is also something to play with somebody else.
 - **Lessons about the recorder itself**: how to hold it, how much air it wants, how to dry it, and the fingers of each note, with the drawing, the sound, and the microphone to see whether it comes out.
+- **Lessons about music**: long and short, the staff, the dot, what to do with a hard bar, playing for somebody.
+- **By ear**: he plays and you give it back, or he asks and you answer.
 - One piece of advice for each song.
 
 The songs and their accompaniment come with the app, because they are for any instrument.
