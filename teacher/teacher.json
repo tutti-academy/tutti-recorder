@@ -43,6 +43,16 @@
         {"id": "7", "at": [78, 540, 52, 26], "look": "hole", "round": 1, "hand": "right", "finger": "little"}
       ]
     },
+    "grip": {
+      "picture": "lesson-hands",
+      "size": [1000, 1167],
+      "view": [215, 395, 610, 580],
+      "behind": ["left"],
+      "tips": {
+        "left": {"thumb": [512, 497], "index": [491, 459], "middle": [482, 532], "ring": [488, 598], "little": [529, 644]},
+        "right": {"thumb": [543, 747], "index": [498, 681], "middle": [502, 756], "ring": [494, 822], "little": [453, 880]}
+      }
+    },
     "positions": [
       {
         "notes": [72],
