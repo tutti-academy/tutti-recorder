@@ -102,14 +102,7 @@
       {
         "notes": [80],
         "press": ["t", "1", "2", "4", "5"],
-        "kind": "German",
-        "says": "A, with two fingers of the right hand. The left one does not move."
-      },
-      {
-        "notes": [80],
-        "press": ["t", "1", "2", "4", "5"],
         "half": ["6"],
-        "kind": "Baroque",
         "says": "A, with three fingers of the right hand, and the last one covers only one of its two small holes."
       },
       {
@@ -189,8 +182,16 @@
       },
       {
         "notes": [92],
+        "press": ["1", "2", "3", "5", "6", "7"],
+        "half": ["t"],
+        "kind": "German",
+        "says": "All the fingers but the right index, and the crack of the thumb."
+      },
+      {
+        "notes": [92],
         "press": ["1", "2", "4"],
         "half": ["t"],
+        "kind": "Baroque",
         "says": "High A with the right index finger."
       },
       {
@@ -487,7 +488,7 @@
           "says": "Inside there is water, from your breath. Take it apart by twisting, pass the rod with a dry cloth, and leave it open for a while."
         },
         {
-          "says": "If it sounds hoarse in the middle of a tune, there is water in the window: cover it with a finger and blow hard once."
+          "says": "If it sounds hoarse in the middle of a tune, there is water inside: suck the air in once, quickly, and it goes away. Do not press on the window nor poke it: its edge makes the sound, and it is easily damaged."
         }
       ]
     },

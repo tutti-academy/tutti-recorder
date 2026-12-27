@@ -6,8 +6,8 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 
 ## To be checked by somebody who teaches
 
-- [ ] **German fingerings** (`teacher/teacher.json`, `positions`), above all high F, high F sharp and G sharp, which change from one maker to another
-- [ ] **Baroque fingerings**: they come from the usual tables, and nobody here plays one
+- [ ] **German fingerings** (`teacher/teacher.json`, `positions`): compared on paper with the charts of Mollenhauer and Moeck, and not yet tried on a recorder. Above all both G sharps and high F sharp
+- [ ] **Baroque fingerings**: compared with the same makers, and nobody here plays one
 - [ ] **How to know which one you have** (`kinds`): is there a clearer way to tell it to a child?
 - [ ] **The order of the notes** (`course`): F comes before F sharp and B flat. Is that how you do it?
 - [ ] **The advice** on each note, each lesson and each song: is it what you would say in class?
