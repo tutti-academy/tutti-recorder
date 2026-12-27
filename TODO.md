@@ -11,9 +11,11 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 - [ ] **How to know which one you have** (`kinds`): is there a clearer way to tell it to a child?
 - [ ] **The order of the notes** (`course`): F comes before F sharp and B flat. Is that how you do it?
 - [ ] **The advice** on each note, each lesson and each song: is it what you would say in class?
+- [ ] **The questions of the exams** (`exams`): is each answer the right one, and are the others clearly wrong? Would you ask it?
 
 ## Not there yet
 
+- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the songs of the course; the family of the recorder; how it is looked after
 - [ ] More songs with only four notes, B to C: there are three
 - [ ] **Baroque music**: a second part of the course for the Baroque recorder, with easy pieces of Hotteterre, Van Eyck, Telemann… It needs somebody who knows that music
 - [ ] The alto recorder, which is another instrument with other notes: it would be another teacher
