@@ -1,0 +1,21 @@
+# This page says who the library is. The lines that begin with # are explanations: the program does not read them.
+# To make a library of your own, do not copy this page (its id is taken): python library.py new my-library
+
+# Never changes: the progress of the people who practise with it hangs from it.
+id: tuttirecorde
+
+name: Tutti Recorder
+about: Bruno, who teaches the recorder of school, with his course: from B, A and G to a whole concert.
+
+# Who answers for it, and where to write if something is wrong
+by: Tutti Academy
+contact: https://github.com/tutti-academy/tutti-recorder/issues
+
+# The language of the texts
+language: en
+
+# The licence of what does not say another
+licence: GPL-3.0-only
+
+# The instrument of the pieces that do not say another
+instrument: Recorder

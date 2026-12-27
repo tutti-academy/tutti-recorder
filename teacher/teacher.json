@@ -1,0 +1,684 @@
+{
+  "name": "Bruno",
+  "says": "Songs that everybody knows, from the first day. The recorder of school, and it can sound very well.",
+  "voice": {
+    "who": "man",
+    "pitch": 1.05
+  },
+  "instrument": {
+    "id": "recorder",
+    "name": "Recorder",
+    "title": "Recorder",
+    "transpose": -12,
+    "low": 72,
+    "high": 93,
+    "kinds": [
+      {
+        "name": "German",
+        "tell": "The usual one at school. Of the holes in front, the fifth from the top is smaller than the fourth. Many have a G behind."
+      },
+      {
+        "name": "Baroque",
+        "tell": "The one of the old music. The fifth hole is larger than the fourth. Many have a B behind."
+      }
+    ],
+    "board": {
+      "size": [200, 600],
+      "parts": [
+        {"id": "b1", "at": [76, 0, 48, 60], "look": "body", "round": 0.5},
+        {"id": "b2", "at": [64, 34, 72, 136], "look": "body", "round": 0.3},
+        {"id": "window", "at": [86, 100, 28, 18], "look": "black", "round": 0.2},
+        {"id": "b3", "at": [70, 170, 60, 340], "look": "body", "round": 0.1},
+        {"id": "b4", "at": [60, 160, 80, 20], "look": "body", "round": 0.5},
+        {"id": "b5", "at": [66, 506, 68, 86], "look": "body", "round": 0.3},
+        {"id": "b6", "at": [60, 498, 80, 20], "look": "body", "round": 0.5},
+        {"id": "t", "at": [16, 188, 34, 34], "look": "hole", "round": 1, "hand": "left", "finger": "thumb"},
+        {"id": "1", "at": [84, 204, 32, 32], "look": "hole", "round": 1, "hand": "left", "finger": "index"},
+        {"id": "2", "at": [84, 252, 32, 32], "look": "hole", "round": 1, "hand": "left", "finger": "middle"},
+        {"id": "3", "at": [84, 300, 32, 32], "look": "hole", "round": 1, "hand": "left", "finger": "ring"},
+        {"id": "4", "at": [84, 358, 32, 32], "look": "hole", "round": 1, "hand": "right", "finger": "index"},
+        {"id": "5", "at": [84, 406, 32, 32], "look": "hole", "round": 1, "hand": "right", "finger": "middle"},
+        {"id": "6", "at": [74, 454, 52, 26], "look": "hole", "round": 1, "hand": "right", "finger": "ring"},
+        {"id": "7", "at": [78, 540, 52, 26], "look": "hole", "round": 1, "hand": "right", "finger": "little"}
+      ]
+    },
+    "positions": [
+      {
+        "notes": [72],
+        "press": ["t", "1", "2", "3", "4", "5", "6", "7"],
+        "says": "Every hole, and not one leaking. Blow as if you wanted to mist a window: warm and slow."
+      },
+      {
+        "notes": [73],
+        "press": ["t", "1", "2", "3", "4", "5", "6"],
+        "half": ["7"],
+        "says": "Low C, with the little finger on only one of its two small holes. If yours has a single hole, this note is hardly there."
+      },
+      {
+        "notes": [74],
+        "press": ["t", "1", "2", "3", "4", "5", "6"],
+        "says": "All of them but the little finger. Soft air: if it squeaks, you are blowing too hard."
+      },
+      {
+        "notes": [75],
+        "press": ["t", "1", "2", "3", "4", "5"],
+        "half": ["6"],
+        "says": "Low D, with the ring finger on only one of its two small holes."
+      },
+      {
+        "notes": [76],
+        "press": ["t", "1", "2", "3", "4", "5"],
+        "says": "The left hand, and two fingers of the right one."
+      },
+      {
+        "notes": [77],
+        "press": ["t", "1", "2", "3", "4"],
+        "kind": "German",
+        "says": "Only one finger more than G. This is what the German recorder was made for."
+      },
+      {
+        "notes": [77],
+        "press": ["t", "1", "2", "3", "4", "6", "7"],
+        "kind": "Baroque",
+        "says": "The middle finger stays up between the others. It is called a forked fingering, and one gets used to it."
+      },
+      {
+        "notes": [78],
+        "press": ["t", "1", "2", "3", "5", "6", "7"],
+        "kind": "German",
+        "says": "G with three fingers more, and the right index finger up."
+      },
+      {
+        "notes": [78],
+        "press": ["t", "1", "2", "3", "5", "6"],
+        "kind": "Baroque",
+        "says": "G with two fingers more, and the right index finger up."
+      },
+      {
+        "notes": [79],
+        "press": ["t", "1", "2", "3"],
+        "says": "The whole left hand. The right one waits, with its fingers over the holes."
+      },
+      {
+        "notes": [80],
+        "press": ["t", "1", "2", "4", "5"],
+        "kind": "German",
+        "says": "A, with two fingers of the right hand. The left one does not move."
+      },
+      {
+        "notes": [80],
+        "press": ["t", "1", "2", "4", "5"],
+        "half": ["6"],
+        "kind": "Baroque",
+        "says": "A, with three fingers of the right hand, and the last one covers only one of its two small holes."
+      },
+      {
+        "notes": [81],
+        "press": ["t", "1", "2"],
+        "says": "From G, only the ring finger lifts, and very little."
+      },
+      {
+        "notes": [82],
+        "press": ["t", "1", "3", "4"],
+        "says": "The middle finger lifts, and the ring finger and the right index finger come down. Slowly: it is a knot, and it comes undone."
+      },
+      {
+        "notes": [83],
+        "press": ["t", "1"],
+        "says": "Thumb and index finger: the first note of nearly everybody."
+      },
+      {
+        "notes": [84],
+        "press": ["t", "2"],
+        "says": "From B, the index and the middle finger change places."
+      },
+      {
+        "notes": [85],
+        "press": ["1", "2"],
+        "says": "Like A, but without the thumb."
+      },
+      {
+        "notes": [86],
+        "press": ["2"],
+        "says": "Only the middle finger. The recorder rests on the lower lip and on the right thumb."
+      },
+      {
+        "notes": [87],
+        "press": ["2", "3", "4", "5", "6"],
+        "says": "Neither the thumb nor the index finger. Nearly all the others come down together."
+      },
+      {
+        "notes": [88],
+        "press": ["1", "2", "3", "4", "5"],
+        "half": ["t"],
+        "says": "Low E, and the thumb opens a crack as thin as a fingernail. The air, only a little faster."
+      },
+      {
+        "notes": [89],
+        "press": ["1", "2", "3", "4"],
+        "half": ["t"],
+        "kind": "German",
+        "says": "Low F, with the crack of the thumb."
+      },
+      {
+        "notes": [89],
+        "press": ["1", "2", "3", "4", "6"],
+        "half": ["t"],
+        "kind": "Baroque",
+        "says": "Low F without the little finger, with the crack of the thumb."
+      },
+      {
+        "notes": [90],
+        "press": ["1", "2", "3", "5", "7"],
+        "half": ["t"],
+        "kind": "German",
+        "says": "It is not like the low one: look at it twice."
+      },
+      {
+        "notes": [90],
+        "press": ["1", "2", "3", "5"],
+        "half": ["t"],
+        "kind": "Baroque",
+        "says": "G with the right middle finger, and the crack of the thumb."
+      },
+      {
+        "notes": [91],
+        "press": ["1", "2", "3"],
+        "half": ["t"],
+        "says": "G, with the crack of the thumb. The other fingers do not even notice."
+      },
+      {
+        "notes": [92],
+        "press": ["1", "2", "4"],
+        "half": ["t"],
+        "says": "High A with the right index finger."
+      },
+      {
+        "notes": [93],
+        "press": ["1", "2"],
+        "half": ["t"],
+        "says": "A, with the crack of the thumb. The smaller the crack, the easier it comes."
+      },
+      {
+        "notes": [94],
+        "press": ["1", "2", "4", "5", "6"],
+        "half": ["t"],
+        "says": "A lot of tongue and a tiny crack."
+      },
+      {
+        "notes": [95],
+        "press": ["1", "2", "4", "5"],
+        "half": ["t"],
+        "says": "The same as the one before, with one finger less."
+      },
+      {
+        "notes": [96],
+        "press": ["1", "4", "5"],
+        "half": ["t"],
+        "says": "The top of the recorder. Short, with a quick “tee”."
+      }
+    ],
+    "tones": [
+      {
+        "midi": 74,
+        "at": 0.2,
+        "loop": [0.6, 1.8003483],
+        "atk": 0.02
+      },
+      {
+        "midi": 78,
+        "at": 2.4,
+        "loop": [0.6, 1.8000181],
+        "atk": 0.02
+      },
+      {
+        "midi": 82,
+        "at": 4.6,
+        "loop": [0.6, 1.800222],
+        "atk": 0.02
+      },
+      {
+        "midi": 86,
+        "at": 6.8,
+        "loop": [0.6, 1.8003483],
+        "atk": 0.02
+      },
+      {
+        "midi": 90,
+        "at": 9.0,
+        "loop": [0.6, 1.8000181],
+        "atk": 0.02
+      },
+      {
+        "midi": 94,
+        "at": 11.2,
+        "loop": [0.6, 1.800222],
+        "atk": 0.02
+      }
+    ]
+  },
+  "places": {
+    "face": [0.0, 0.0, 100.0],
+    "a": [23.962, 45.662, 51.917],
+    "e": [23.962, 45.662, 51.917],
+    "o": [23.962, 45.662, 51.917],
+    "happy": [23.962, 45.662, 51.917],
+    "lids": [27.955, 31.393, 43.93],
+    "eyes": [23.962, 25.685, 51.917],
+    "hold": [0.0, 0.0, 100.0],
+    "hold.head": [25.687, -1.4, 48.594],
+    "hold2": [39.474, 17.442, 23.026],
+    "play": [0.0, 0.0, 100.0],
+    "clap": [0.0, 0.0, 100.0],
+    "clap.head": [26.026, -1.2, 48.027],
+    "mind": [0.0, 0.0, 100.0],
+    "mind.head": [25.687, -1.2, 48.594]
+  },
+  "course": [
+    {
+      "id": "five-notes",
+      "level": 1,
+      "title": "Five notes",
+      "aim": "You will play your first tunes with B, A, G, C and D, and with hardly any air.",
+      "listen": "That every note begins with “too”, and none of them squeaks.",
+      "sound": ["x.long.G.major.5.tongued"],
+      "technique": ["x.scale.G.major.5.tongued"],
+      "studies": ["una-nota"],
+      "works": ["tres-notas", "corderito", "cucu", "abejita", "santos-faciles"],
+      "lessons": ["meet-the-recorder", "first-sound", "b-a-g", "c-and-d", "dry-it"]
+    },
+    {
+      "id": "low-e-and-d",
+      "level": 1,
+      "title": "Down to low D",
+      "aim": "Both hands will play, and the low notes will come out without a squeak.",
+      "listen": "That the low notes do not come later than the others.",
+      "sound": ["x.swell.G.major.5.tongued"],
+      "technique": ["x.scale.G.major.5.three1"],
+      "studies": [],
+      "works": ["farolillo", "granja-pepito", "duende", "arirang"],
+      "lessons": ["low-e-and-d"]
+    },
+    {
+      "id": "low-f",
+      "level": 1,
+      "title": "F",
+      "aim": "You will play songs with F, and go from it to G without looking.",
+      "listen": "That F sounds as full as G.",
+      "sound": ["x.scale.D.minorpent.1.legato"],
+      "technique": ["x.arpeggio.D.minor.1.tongued"],
+      "studies": [],
+      "works": ["fuente-clara", "hator", "si-amas-belleza"],
+      "lessons": ["low-f"]
+    },
+    {
+      "id": "b-flat",
+      "level": 1,
+      "title": "B flat",
+      "aim": "You will play in F major, with a B flat that does not stop the tune.",
+      "listen": "That no other note slips in between A and B flat.",
+      "sound": ["x.long.F.major.5.tongued"],
+      "technique": ["x.scale.F.major.5.tongued"],
+      "studies": [],
+      "works": ["hansel-gretel", "hans", "patitos", "atardecer", "chinche"],
+      "lessons": ["b-flat"]
+    },
+    {
+      "id": "f-sharp",
+      "level": 1,
+      "title": "F sharp",
+      "aim": "You will play in G major, the key of half of the songs in the world.",
+      "listen": "That F sharp does not remind you of F.",
+      "sound": ["x.scale.D.pentatonic.1.tongued"],
+      "technique": ["x.arpeggio.D.major.1.tongued"],
+      "studies": [],
+      "works": ["claro-de-luna", "si-fuera-pajaro", "aranita", "avinon", "cumpleanos"],
+      "lessons": ["f-sharp"]
+    },
+    {
+      "id": "high-e",
+      "level": 2,
+      "title": "The crack of the thumb",
+      "aim": "You will go up to high E as easily as you come down from it.",
+      "listen": "That E is not louder than D.",
+      "sound": ["x.long.A.minor.5.tongued"],
+      "technique": ["x.scale.A.minor.5.tongued", "x.scale.E.minor.1.tongued"],
+      "studies": [],
+      "works": ["gato-tejado", "martinillo", "nick-nack", "alouette", "oh-susana"],
+      "lessons": ["high-e"]
+    },
+    {
+      "id": "c-sharp",
+      "level": 2,
+      "title": "Two sharps",
+      "aim": "You will play in D major, with F sharp and C sharp.",
+      "listen": "That C sharp is high enough: it nearly touches D.",
+      "sound": ["x.long.D.major.1.tongued"],
+      "technique": ["x.scale.D.major.1.tongued", "x.thirds.D.major.1.tongued"],
+      "studies": [],
+      "works": ["todos-los-anos", "o-du-frohliche", "copo", "ratoncito"],
+      "lessons": ["c-sharp"]
+    },
+    {
+      "id": "high-g",
+      "level": 2,
+      "title": "Up to high G",
+      "aim": "You will have a whole octave of G major, and the famous tunes that need it.",
+      "listen": "That the high notes are sweet: a small crack and no force.",
+      "sound": ["x.long.G.major.1.tongued"],
+      "technique": ["x.scale.G.major.1.tongued", "x.arpeggio.G.major.1.tongued"],
+      "studies": [],
+      "works": ["estrellita", "oda-alegria", "largo-nuevo-mundo", "jingle-bells", "montana-vendra"],
+      "lessons": ["high-f-and-g"]
+    },
+    {
+      "id": "low-c",
+      "level": 2,
+      "title": "Low C",
+      "aim": "You will reach the lowest note, and go in and out of it in the middle of a tune.",
+      "listen": "That low C begins at once, without a cough.",
+      "sound": ["x.swell.F.major.1.tongued"],
+      "technique": ["x.scale.F.major.1.tongued", "x.arpeggio.F.major.1.tongued"],
+      "studies": [],
+      "works": ["aguas-tyne", "pensamientos", "boda-mairi"],
+      "lessons": ["low-c"]
+    },
+    {
+      "id": "e-flat",
+      "level": 3,
+      "title": "Tunes in minor",
+      "aim": "You will play in G minor, with E flat, and hear why it sounds sad or mysterious.",
+      "listen": "That E flat and D are two different notes, and not the same one twice.",
+      "sound": ["x.long.G.minor.1.tongued"],
+      "technique": ["x.scale.G.minor.1.tongued", "x.scale.Bb.major.5.legato"],
+      "studies": [],
+      "works": ["bella-ciao", "maria-espinos", "hevenu", "reyes-magos-marcha", "korobushka"],
+      "lessons": ["e-flat"]
+    },
+    {
+      "id": "g-sharp",
+      "level": 3,
+      "title": "G sharp",
+      "aim": "You will play the notes that are between the others, one after another.",
+      "listen": "That going up by semitones sounds like a ramp, and not like a stair.",
+      "sound": ["x.semitones.G.chromatic.1.legato"],
+      "technique": ["x.scale.E.major.1.tongued", "x.arpeggio.E.major.1.tongued"],
+      "studies": [],
+      "works": ["cae-la-nieve", "aloha-oe", "llego-mayo"],
+      "lessons": ["g-sharp"]
+    },
+    {
+      "id": "high-a",
+      "level": 3,
+      "title": "Dances up to high A",
+      "aim": "You will play whole dances, with the high notes in their place and the beat always alive.",
+      "listen": "That the feet of whoever listens start to move.",
+      "sound": ["x.long.A.minor.1.tongued"],
+      "technique": ["x.scale.A.minor.1.tongued", "x.thirds.G.major.1.tongued"],
+      "studies": [],
+      "works": ["comadreja", "scotland-brave", "zapatillas-oro", "flores-edimburgo", "petronella"],
+      "lessons": ["high-a"]
+    },
+    {
+      "id": "on-stage",
+      "level": 3,
+      "title": "For an audience",
+      "aim": "You will play a famous piece from beginning to end in front of somebody.",
+      "listen": "That a slip does not stop you: nobody notices it if the music goes on.",
+      "sound": ["x.semitones.D.chromatic.1.legato"],
+      "technique": ["x.scale.A.harmonic.1.legato", "x.turns.G.major.1.tongued"],
+      "studies": [],
+      "works": ["wellerman", "when-the-saints", "cucaracha", "para-elisa", "jesus-alegria"],
+      "lessons": ["the-last-ones"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "meet-the-recorder",
+      "title": "How to hold it",
+      "steps": [
+        {"says": "The left hand goes above, always, even if you write with it. Its thumb covers the hole behind."},
+        {
+          "says": "The right hand goes below. Its thumb covers nothing: it holds the recorder from behind, more or less under the index finger."
+        },
+        {
+          "says": "Put the tip between your lips, without biting it, and let the recorder hang away from your chest. Shoulders down."
+        }
+      ]
+    },
+    {
+      "id": "first-sound",
+      "title": "The air: less than you think",
+      "steps": [
+        {
+          "says": "A recorder asks for very little air. Blow on your hand as if you were cooling soup without spilling it: that much."
+        },
+        {"says": "Each note begins with the tongue: say “too”, but without voice. Not with a push of air."},
+        {
+          "says": "If it squeaks, there are only two reasons: too much air, or a hole that is not well covered. It happens to everybody."
+        }
+      ]
+    },
+    {
+      "id": "b-a-g",
+      "title": "B, A and G",
+      "steps": [
+        {
+          "says": "Cover the holes with the soft part of the finger, not with the tip. If you press for a moment and look, you will see the circle marked on it."
+        }
+      ],
+      "notes": [83, 81, 79]
+    },
+    {
+      "id": "c-and-d",
+      "title": "High C and high D",
+      "steps": [
+        {
+          "says": "Two notes with hardly any fingers. The ones that lift stay near: a finger that goes far comes back late."
+        }
+      ],
+      "notes": [84, 86]
+    },
+    {
+      "id": "dry-it",
+      "title": "Before you put it away",
+      "steps": [
+        {
+          "says": "Inside there is water, from your breath. Take it apart by twisting, pass the rod with a dry cloth, and leave it open for a while."
+        },
+        {
+          "says": "If it sounds hoarse in the middle of a tune, there is water in the window: cover it with a finger and blow hard once."
+        }
+      ]
+    },
+    {
+      "id": "low-e-and-d",
+      "title": "Low E and low D",
+      "steps": [
+        {
+          "says": "Now the right hand plays. Put down first the whole left hand, as in G, and then the others one by one, from the top."
+        },
+        {
+          "says": "If it does not sound, do not blow harder: look for the hole that leaks. It is nearly always the ring finger of the left hand."
+        }
+      ],
+      "notes": [76, 74]
+    },
+    {
+      "id": "low-f",
+      "title": "F",
+      "steps": [
+        {
+          "says": "This is the note in which the two kinds of recorder are different. If yours sounds out of tune, look whether you chose the right kind."
+        }
+      ],
+      "notes": [77]
+    },
+    {
+      "id": "b-flat",
+      "title": "B flat",
+      "steps": [
+        {
+          "says": "Go from A to B flat and back ten times, without hurry and with a single breath. All the fingers have to arrive together."
+        }
+      ],
+      "notes": [82]
+    },
+    {
+      "id": "f-sharp",
+      "title": "F sharp",
+      "steps": [
+        {
+          "says": "It lives between E and G. In G major, which is the key of half of the songs, it is there all the time."
+        }
+      ],
+      "notes": [78]
+    },
+    {
+      "id": "high-e",
+      "title": "The thumb opens a crack: high E",
+      "steps": [
+        {
+          "says": "Up to here the thumb was either on or off. Now it bends, and the nail leaves a crack at the top of the hole."
+        },
+        {
+          "says": "Play low E and, without stopping the air, open the crack: the note jumps up by itself. That is the whole secret of the high notes."
+        }
+      ],
+      "notes": [88]
+    },
+    {
+      "id": "c-sharp",
+      "title": "C sharp",
+      "notes": [85]
+    },
+    {
+      "id": "high-f-and-g",
+      "title": "High F, F sharp and G",
+      "steps": [
+        {
+          "says": "The thumb does not move from its crack: only the other fingers do. Learn first G, which is the easiest one."
+        }
+      ],
+      "notes": [91, 89, 90]
+    },
+    {
+      "id": "low-c",
+      "title": "Low C",
+      "steps": [
+        {
+          "says": "If your little finger does not reach, turn the last piece of the recorder a little, until its holes come to you."
+        }
+      ],
+      "notes": [72]
+    },
+    {
+      "id": "e-flat",
+      "title": "E flat, high and low",
+      "notes": [87, 75]
+    },
+    {
+      "id": "g-sharp",
+      "title": "G sharp",
+      "steps": [{"says": "It is also called A flat: the same note with two names, by where one comes from."}],
+      "notes": [80]
+    },
+    {
+      "id": "high-a",
+      "title": "High G sharp and high A",
+      "notes": [92, 93]
+    },
+    {
+      "id": "the-last-ones",
+      "title": "The ones that are left",
+      "steps": [
+        {
+          "says": "With these you have all the notes of the recorder. Songs hardly ever ask for them, but it is good to know where they are."
+        }
+      ],
+      "notes": [73, 94, 95, 96]
+    }
+  ],
+  "notes": {
+    "una-nota": "It is all one note, B. What changes is the rhythm: clap it first.",
+    "tres-notas": "B, A, G: one finger more each time. Those that lift stay near.",
+    "corderito": "The D of bar 8 is far from B. Do it in silence before you begin.",
+    "cucu": "D and B are the cuckoo: light, as if it were far away.",
+    "abejita": "Breathe in the rests of bars 6 and 8, and only there.",
+    "santos-faciles": "Hold the D of bar 5 for its four beats, without letting it fall.",
+    "farolillo": "It swings in two, like a lantern in the hand of somebody who walks.",
+    "granja-pepito": "Bar 3 ends on low D and bar 4 begins on E: the right hand hardly moves.",
+    "duende": "In bar 5, from G to high D: everything lifts but one finger.",
+    "arirang": "It begins very low: little air, and warm. It is a slow walk.",
+    "fuente-clara": "It begins on F. Put the fingers in their place before you blow.",
+    "hator": "A Basque Christmas song. Hold the low D of bar 8 without pushing it.",
+    "si-amas-belleza": "It has rests in the middle of the phrases: use them to breathe.",
+    "hansel-gretel": "A and B flat, in bar 5: one finger lifts and two come down.",
+    "hans": "Bar 7 climbs F, G, A, B flat. Say the names aloud before you play them.",
+    "patitos": "The four notes of the beginning are ducks in a line: all alike.",
+    "atardecer": "It is a round: when you know it, let a friend begin a little later.",
+    "chinche": "Many notes repeat. The tongue does the work, and the fingers rest.",
+    "claro-de-luna": "F sharp comes in bar 13, on the way down to E.",
+    "si-fuera-pajaro": "Bar 11 goes down to F sharp. Practise only that bar, and then the rest.",
+    "aranita": "The spider climbs in bars 9 and 10: B, C, D.",
+    "avinon": "Bar 8 is F sharp, G, A and low D: the hardest one. Slowly.",
+    "cumpleanos": "The leap to the high D of bar 9: hear it in your head before you play it.",
+    "gato-tejado": "High E waits in bar 7. The crack of the thumb, ready one note before.",
+    "martinillo": "D, E, D, in bar 7: nearly every finger moves. First very slowly.",
+    "nick-nack": "Bar 7 comes down from high E step by step: four equal notes.",
+    "alouette": "In bar 11 the high D asks and the low D answers.",
+    "oh-susana": "The two short notes of the beginning lead to the B: light.",
+    "todos-los-anos": "C sharp is in bar 8, coming down from D.",
+    "o-du-frohliche": "C sharp goes up to D in bar 8, and down to B in bar 9.",
+    "copo": "D and C sharp, in bar 10: the index finger comes down, and that is all.",
+    "ratoncito": "The mouse runs up in bar 5, and C sharp goes by in a moment.",
+    "estrellita": "It begins easy and then goes up. The high notes, without force.",
+    "oda-alegria": "Nearly everything goes by steps, like a crowd that walks singing.",
+    "largo-nuevo-mundo": "Very slow. Breathe at the end of bar 4, and not before.",
+    "jingle-bells": "In bar 5 it leaps from low D to B, and comes down by steps.",
+    "montana-vendra": "High G is in bar 10, three times in a row: a tiny crack.",
+    "aguas-tyne": "Bar 7 rests on low C: slow, warm air, and no fear.",
+    "pensamientos": "Bar 8 goes from E to low C: the last two fingers come down together.",
+    "boda-mairi": "Low C only passes by, in bar 11. Do not run towards it.",
+    "bella-ciao": "E flat comes in bar 9, at the very top of the song.",
+    "maria-espinos": "The E flat of bar 7 is short, and goes back to D at once.",
+    "hevenu": "Bar 7 begins on high G: breathe in the rest just before.",
+    "reyes-magos-marcha": "It is a march: the short notes go very near the next one.",
+    "korobushka": "Three equal notes and a step up: bar 5, and again bar 7.",
+    "cae-la-nieve": "A, G sharp, A, in bar 9: the left hand does not move.",
+    "aloha-oe": "The G sharp of bar 8 is only a wave between two As.",
+    "llego-mayo": "Light, in three. The first note of each bar is the one that steps on the ground.",
+    "comadreja": "The “pop” is the high E of bar 11: give it a surprise.",
+    "scotland-brave": "The low C of the beginning is only the step to go in: short.",
+    "zapatillas-oro": "It lives among the high notes: keep the crack of the thumb always ready.",
+    "flores-edimburgo": "In bar 6 it leaps from B to high G. Prepare the thumb.",
+    "petronella": "Practise bar 8 on its own: C sharp, D, B, C sharp.",
+    "wellerman": "A song of the sea: strong steps, and do not hurry.",
+    "when-the-saints": "Breathe in the rest of bar 6, which comes back in bar 8.",
+    "cucaracha": "Three short notes and a leap. Say it before you play it.",
+    "para-elisa": "E and D sharp, again and again. Always at the same speed, and slow.",
+    "jesus-alegria": "It hardly ever stops. Decide where to breathe, and write it with the pencil."
+  },
+  "words": {
+    "first": [
+      "Good morning! Is the recorder in one piece? Then let us begin.",
+      "Come in. Warm it in your hands for a moment: it sounds better.",
+      "Hello! Today with little air and a lot of tongue."
+    ],
+    "lesson": ["Before playing, something new: {0}."],
+    "rest": [
+      "That is enough for today. Dry it before you put it away.",
+      "Finished! Now play something for somebody at home."
+    ],
+    "good": ["Now that is a tune.", "Very good. Nobody would say you have just learnt it."],
+    "lost": ["It gets lost to everybody the first time. Slower, and we go together."],
+    "work": ["And now, a song.", "What we came for: let us play."],
+    "friend": ["To finish, one that you already know. Enjoy it."]
+  },
+  "rules": {
+    "tasks": 1,
+    "share": {
+      "friend": 2
+    }
+  }
+}

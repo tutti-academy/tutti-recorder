@@ -1,0 +1,30 @@
+# What is missing
+
+Bruno was made by people who do not teach the recorder. If you do, here is where you can help most. Nothing here needs a program: everything is in text files, and [Make a teacher](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/make-a-teacher.md) explains them.
+
+Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell it in your own words, in English or in Spanish, or send the change yourself. One corrected sentence is already a great help.
+
+## To be checked by somebody who teaches
+
+- [ ] **German fingerings** (`teacher/teacher.json`, `positions`), above all high F, high F sharp and G sharp, which change from one maker to another
+- [ ] **Baroque fingerings**: they come from the usual tables, and nobody here plays one
+- [ ] **How to know which one you have** (`kinds`): is there a clearer way to tell it to a child?
+- [ ] **The order of the notes** (`course`): F comes before F sharp and B flat. Is that how you do it?
+- [ ] **The advice** on each note, each lesson and each song: is it what you would say in class?
+
+## Not there yet
+
+- [ ] More songs with only three, four or five notes: the first weeks need many, and there are few
+- [ ] **Baroque music**: a second part of the course for the Baroque recorder, with easy pieces of Hotteterre, Van Eyck, Telemann… It needs somebody who knows that music
+- [ ] The alto recorder, which is another instrument with other notes: it would be another teacher
+- [ ] Two voices, to play with the person at the next desk
+- [ ] A recording of a real recorder. The voice of the guide is made with numbers
+- [ ] Recordings of children playing, with their squeaks, to see how well the app listens. Only with the permission of their families
+- [ ] Drawings for the lessons: both hands on the recorder, the soft part of the finger over the hole, the crack of the thumb
+- [ ] More faces for Bruno: when he listens, when he thinks, when he counts a bar
+- [ ] More languages: `teacher/es.json` is the Spanish one, and another is a file like it
+
+## For schools
+
+- [ ] Do you use another list of songs in your country or your region? Tell us which ones. They have to be traditional, or by somebody who died long enough ago, or be given with permission
+- [ ] What does a class of twenty-five need, that one student at home does not?
