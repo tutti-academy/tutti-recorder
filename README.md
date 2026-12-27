@@ -34,6 +34,7 @@ teacher/             Bruno
    es.json           the same in Spanish
    ….webp            his drawings, and those of the lessons (lesson-….webp)
    voice.mp3         a few notes, for the guide of the app
+   model.glb         the recorder in three dimensions
 library.py           checks it all and turns it into what the app reads
 ```
 
@@ -44,3 +45,8 @@ To build it you only need Python 3.10 or later: `python library.py build`, and `
 We do not teach the recorder, and it shows in places. **[What is missing](TODO.md)** says where somebody who does can do the most good: nobody has to know how to program.
 
 [Make a teacher](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/make-a-teacher.md) explains every file.
+
+## Licence
+
+- **Our drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
+- **The recorder in three dimensions** (`teacher/model.glb`) is [Recorder - Flauta Doce Soprano](https://blendswap.com/blend/3641), by gidenilson, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We gave it other materials and fewer triangles, and the holes of the German fingering: the fourth is wider and the fifth narrower.

@@ -56,7 +56,8 @@ TUTOR, PICTURE, SOUND = (
     MB,
     MB // 4,
     MB,
-)  # each file of a teacher: the JSON ones, each drawing and the notes of the voice
+)  # each file of a teacher: the JSON ones, each drawing, and the notes of the voice or the model of the instrument
+TRIANGLES = 80_000  # of the model of an instrument
 WIDEST = 1600  # pixels of a drawing: once decoded, it takes four bytes for each one
 LONGEST = 1200  # seconds: half an hour of music, once decoded, does not fit in a phone
 MOODS = ["fireflies", "stars", "snow", "petals", "bubbles", "confetti", "sparks", "none"]
@@ -109,7 +110,7 @@ NOTE["additionalItems"] = False
 NOTES = many(NOTE, 30000)
 PARTS = ("sound", "technique", "recall", "study", "work", "friend")  # of a class
 SAID = {"title": text(120, 1), "subtitle": text(160), "about": text(1500)}
-FILE = r"^[a-z][a-z0-9-]{0,30}\.(json|webp|mp3)$"
+FILE = r"^[a-z][a-z0-9-]{0,30}\.(json|webp|mp3|glb)$"
 HAND = many(
     like("^([a-z0-9][a-z0-9-]{0,15})?$"), 5, 5
 )  # where each finger rests, from the thumb; "" is nowhere
@@ -269,6 +270,7 @@ SCHEMAS = {
         "name says instrument course",
         name=text(40, 1),
         says=text(160, 1),
+        credits=text(1000, 1),  # what is by others in this folder, and its licence
         voice=of(who={"enum": ["woman", "man"]}, pitch=number(0.5, 2), rate=number(0.6, 1.5)),
         instrument=record(
             "id name title low high",
@@ -408,8 +410,8 @@ SCHEMAS = {
             first=when("On opening the class, before anything has been played"),
             empty=when("There is no music to make a class with"),
             over=when("The class of today is finished"),
-            rest=when("After it: until tomorrow, with nothing left to do"),
-            tasks=when("After it: until tomorrow, with homework"),
+            rest=when("After it: there is nothing left to do (and `until` is said next)"),
+            tasks=when("After it: there is homework (and `until` is said next)"),
             one=when("Only one thing is left of the class"),
             left=when("Several things are left. {0}: how many"),
             now=when("What comes now. {0}: the title"),
@@ -421,6 +423,16 @@ SCHEMAS = {
             last=when("What was played last. {0}: the title"),
             back=when("Greeting somebody who has not played for two weeks"),
             calm=when("After that one: how to begin"),
+            week=when("The first class of a week. {0}: the work it is for"),
+            weekOn=when("Another class of the same week. {0}: the work"),
+            weekWhole=when("The last class of the week: the student plays the work for you. {0}: the work"),
+            weekPart=when("Which part of the work is read today. {0}: “the first half”, or “bars 1–16”"),
+            lead=when("The end of the greeting: you say what comes after each thing"),
+            moved=when("The class of another day, which could not be, is today"),
+            dayOff=when("There is no class today. {0}: the day of the next one, like this: Thursday"),
+            until=when("After that: see you on the day of the next class. {0}: the day, like this: Thursday"),
+            weekOver=when("There are no more classes this week"),
+            meanwhile=when("After one of those two: the homework can be done"),
             end=when("The course is over, and the works are chosen from the whole library"),
             sound=when("Before the first exercise of sound of the class"),
             technique=when("Before the first exercise of technique"),
@@ -1331,9 +1343,33 @@ def webp(b):
     raise Fault("it is a WebP of a kind that is not known")
 
 
+def solid(b, needed):
+    """What is wrong with the model of the instrument (model.glb), or None. `needed`: the parts that are pressed"""
+    if b[:4] != b"glTF" or len(b) < 20 or b[16:20] != b"JSON":
+        return "it is not a binary glTF"
+    try:
+        g = loads(b[20 : 20 + int.from_bytes(b[12:16], "little")])
+        nodes, points = g["nodes"], [a["count"] for a in g["accessors"] if a["type"] == "SCALAR"]
+        names = {nodes[i].get("name") for i in g["scenes"][0]["nodes"]}
+        credit = g["asset"].get("copyright")
+    except (ValueError, KeyError, IndexError, TypeError) as e:
+        return f"it cannot be read ({type(e).__name__}: {e})"
+    if any("uri" in x for k in ("buffers", "images") for x in g.get(k, ())):
+        return "everything has to be inside of it"
+    if odd := set(g.get("extensionsRequired", ())) - {"KHR_mesh_quantization"}:
+        return f"the app does not know {min(odd)}"
+    if sum(points) > 3 * TRIANGLES:
+        return f"{sum(points) // 3} triangles, and the most is {TRIANGLES}"
+    if lost := sorted(needed - names):
+        return f"no node on top is called {lost[0]}, which is pressed"
+    if not credit:
+        return "asset.copyright: whose is it, and with which licence?"
+    return None
+
+
 def room(name):
     """How big a file of the teacher may be"""
-    return TUTOR if name.endswith(".json") else SOUND if name.endswith(".mp3") else PICTURE
+    return TUTOR if name.endswith(".json") else SOUND if name.endswith((".mp3", ".glb")) else PICTURE
 
 
 def told(s):
@@ -1394,6 +1430,8 @@ def spoken(x):
     """Every sentence of a teacher that can be said in another language"""
     i, p = x["instrument"], x.get("path", {})
     yield from (x["says"], i["name"], i["title"])
+    if "credits" in x:
+        yield x["credits"]
     for f in i.get("fingerings", ()):
         yield from f["names"]
     yield from (a["says"] for a in i.get("board", {}).get("parts", ()) if "says" in a)
@@ -1527,7 +1565,7 @@ def tutor(files, languages):
                     return f"{n}: {'×'.join(map(str, webp(b)))} pixels, and the most is {WIDEST}"
             except Fault as e:
                 return f"{n}: {e}"
-        elif n != "voice.mp3":
+        elif n not in ("voice.mp3", "model.glb"):
             return f"{n}: it has no use here"
     t = x.get("teacher.json")
     if not t:
@@ -1564,6 +1602,12 @@ def tutor(files, languages):
         (w, h), (a, b) = webp(files[f"{i['grip']['picture']}.webp"]), i["grip"]["size"]
         if abs(w * b / (h * a) - 1) > 0.02:
             return f"instrument.grip.size: the picture is {w}×{h}, and not {a:g}×{b:g}"
+    if "model.glb" in files:
+        if "board" not in i:
+            return "model.glb: there is no instrument.board to say what its parts are"
+        used = {x for p in i.get("positions", ()) for x in (*p["press"], *p.get("half", ()))}
+        if e := solid(files["model.glb"], used):
+            return f"model.glb: {e}"
     if ("tones" in i) != ("voice.mp3" in files):
         return "instrument.tones and voice.mp3 go together: the notes of the guide, and where each one is"
     if i.get("tones"):
@@ -1610,7 +1654,9 @@ def teacher_of(folder, base, own):
     if not d.is_dir():
         return None
     files = {
-        p.name: p.read_bytes() for p in sorted(d.iterdir()) if p.suffix.lower() in (".json", ".webp", ".mp3")
+        p.name: p.read_bytes()
+        for p in sorted(d.iterdir())
+        if p.suffix.lower() in (".json", ".webp", ".mp3", ".glb")
     }
     langs = [n[:-5] for n in files if re.fullmatch(r"[a-z]{2,3}\.json", n)]
     if base in langs:
