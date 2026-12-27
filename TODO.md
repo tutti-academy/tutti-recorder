@@ -21,7 +21,8 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 - [ ] Two and three recorders at once, for a whole class
 - [ ] A recording of a real recorder. The voice of the guide is made with numbers
 - [ ] Recordings of children playing, with their squeaks, to see how well the app listens. Only with the permission of their families
-- [ ] Drawings for the lessons: both hands on the recorder, the soft part of the finger over the hole, the crack of the thumb
+- [x] Drawing of both hands on the recorder
+- [ ] More drawings for the lessons: the soft part of the finger over the hole, the crack of the thumb
 - [ ] More faces for Bruno: when he listens, when he thinks, when he counts a bar
 - [ ] More languages: `teacher/es.json` is the Spanish one, and another is a file like it
 

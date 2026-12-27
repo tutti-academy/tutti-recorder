@@ -640,9 +640,10 @@
       "id": "meet-the-recorder",
       "title": "How to hold it",
       "steps": [
-        {"says": "The left hand goes above, always, even if you write with it. Its thumb covers the hole behind."},
+        {"says": "The left hand goes above, always, even if you write with it. Its thumb covers the hole behind. You see me from the front: my left hand is on your right.", "picture": "lesson-hands"},
         {
-          "says": "The right hand goes below. Its thumb covers nothing: it holds the recorder from behind, more or less under the index finger."
+          "says": "The right hand goes below. Its thumb covers nothing: it holds the recorder from behind, more or less under the index finger.",
+          "picture": "lesson-hands"
         },
         {
           "says": "Put the tip between your lips, without biting it, and let the recorder hang away from your chest. Shoulders down."
