@@ -305,7 +305,7 @@
     {
       "id": "b-a-g",
       "level": 1,
-      "title": "Three notes",
+      "title": "The first three notes: B, A and G",
       "aim": "You will play whole tunes with only three notes, B, A and G, and with hardly any air.",
       "listen": "That every note begins with “too”, and none of them squeaks.",
       "sound": [],
@@ -331,7 +331,7 @@
     {
       "id": "high-c",
       "level": 1,
-      "title": "And one more: C",
+      "title": "High C",
       "aim": "You will go from B to C, and nobody will hear the fingers change places.",
       "listen": "That no other note slips in between B and C.",
       "sound": [],
@@ -344,7 +344,7 @@
     {
       "id": "five-notes",
       "level": 1,
-      "title": "Five notes",
+      "title": "Five notes: high D",
       "aim": "You will reach D by lifting only the thumb, and play tunes that you have known for years.",
       "listen": "That D is not louder than the others: it needs hardly any air.",
       "sound": ["x.long.G.major.5.tongued"],
@@ -358,7 +358,7 @@
     {
       "id": "tongue-and-fingers",
       "level": 1,
-      "title": "Tongue and fingers",
+      "title": "Tongue and fingers together",
       "aim": "You will play livelier tunes with the same five notes, and the tongue and the fingers will arrive together.",
       "listen": "That the short notes are as clear as the long ones.",
       "sound": [],
@@ -406,7 +406,7 @@
     {
       "id": "low-f",
       "level": 1,
-      "title": "F",
+      "title": "Low F",
       "aim": "You will play songs with F, and go from it to G without looking.",
       "listen": "That F sounds as full as G.",
       "sound": ["x.scale.D.minorpent.1.legato"],
@@ -467,7 +467,7 @@
     {
       "id": "high-e",
       "level": 2,
-      "title": "The crack of the thumb",
+      "title": "High E, with the thumb half open",
       "aim": "You will go up to high E as easily as you come down from it.",
       "listen": "That E is not louder than D.",
       "sound": ["x.long.A.minor.5.tongued"],
@@ -514,7 +514,7 @@
     {
       "id": "c-sharp",
       "level": 2,
-      "title": "Two sharps",
+      "title": "Two sharps: D major",
       "aim": "You will play in D major, with F sharp and C sharp.",
       "listen": "That C sharp is high enough: it nearly touches D.",
       "sound": ["x.long.D.major.1.tongued"],
@@ -589,7 +589,7 @@
     {
       "id": "e-flat",
       "level": 3,
-      "title": "Tunes in minor",
+      "title": "Tunes in minor, with E flat",
       "aim": "You will play in G minor, with E flat, and hear why it sounds sad or mysterious.",
       "listen": "That E flat and D are two different notes, and not the same one twice.",
       "sound": ["x.long.G.minor.1.tongued"],
@@ -639,7 +639,7 @@
     {
       "id": "concert-hall",
       "level": 3,
-      "title": "From the concert hall",
+      "title": "Tunes for orchestra",
       "aim": "You will play the great tunes of the orchestra, and it will play with you.",
       "listen": "That each phrase has a place it is going to.",
       "sound": ["x.swell.A.minor.1.tongued"],
@@ -661,7 +661,7 @@
     {
       "id": "on-stage",
       "level": 3,
-      "title": "For an audience",
+      "title": "Playing for an audience",
       "aim": "You will play a famous piece from beginning to end in front of somebody.",
       "listen": "That a slip does not stop you: nobody notices it if the music goes on.",
       "sound": ["x.semitones.D.chromatic.1.legato"],
@@ -675,7 +675,7 @@
   "lessons": [
     {
       "id": "meet-the-recorder",
-      "title": "Out of its case",
+      "title": "The parts of the recorder",
       "steps": [
         {"says": "Take your recorder out of its case and lay it on your knees. Let us see what it is made of."},
         {
@@ -734,7 +734,7 @@
     },
     {
       "id": "first-sound",
-      "title": "Soft air and a quick tongue",
+      "title": "The first sound: soft air and tongue",
       "steps": [
         {
           "says": "The recorder wants so little air that it hardly notices when you blow. Take off its head: we will use only that.",
@@ -804,7 +804,7 @@
     },
     {
       "id": "left-hand-above",
-      "title": "The left hand goes above",
+      "title": "Which hand goes above",
       "steps": [
         {
           "says": "Look at the backs of your hands, with the thumbs stretched out. The one that draws a letter L is the left one."
@@ -883,7 +883,7 @@
     },
     {
       "id": "dry-it",
-      "title": "A dry recorder is a happy one",
+      "title": "Drying and washing the recorder",
       "steps": [
         {
           "says": "Mist your hand, and then touch it. Those little drops are left inside the recorder too, each time you play."
@@ -944,7 +944,7 @@
     },
     {
       "id": "three-places",
-      "title": "Knees, chin, lips",
+      "title": "How to sit and hold the recorder",
       "steps": [
         {"says": "Sit near the edge of the chair, or stand up, as tall as if a thread held you from above."},
         {
@@ -993,7 +993,7 @@
     },
     {
       "id": "no-leaks",
-      "title": "Finger detectives",
+      "title": "Covering the holes well",
       "steps": [
         {
           "says": "Squeaks have a culprit: a hole that lets air out, however little it is. Today we go looking for it."
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "b-a-g",
-      "title": "And G: three notes",
+      "title": "Playing B, A and G",
       "steps": [
         {
           "says": "Thumb, index, middle, and now the ring finger. The whole left hand is at work: this is G.",
@@ -1176,7 +1176,7 @@
     },
     {
       "id": "long-and-short",
-      "title": "Long, short and silent",
+      "title": "Crotchets, minims and rests",
       "steps": [
         {
           "says": "Walk on the spot, and tap with each step. These notes are crotchets: one step each. Say “ta”.",
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "a-whole-song",
-      "title": "A whole song",
+      "title": "Playing a whole song",
       "steps": [
         {
           "says": "Today, a whole song: Au clair de la lune, from France. For now, only listen.",
@@ -1274,7 +1274,7 @@
     },
     {
       "id": "my-echo",
-      "title": "The echo",
+      "title": "Playing by ear what you hear",
       "steps": [
         {
           "says": "Today without paper: music comes in through the ears. Close your eyes and listen.",
@@ -1323,7 +1323,7 @@
     },
     {
       "id": "hello-c",
-      "title": "High C, with two fingers",
+      "title": "High C",
       "steps": [
         {"says": "Put on A: thumb, index and middle finger. Without blowing.", "show": {"press": ["t", "1", "2"]}},
         {
@@ -1364,7 +1364,7 @@
     },
     {
       "id": "the-swap",
-      "title": "B and C change places",
+      "title": "Going from B to C",
       "steps": [
         {
           "says": "B is thumb and index. C is thumb and middle. Between them, two fingers move at once, like a seesaw.",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": "the-staff",
-      "title": "A ladder of five lines",
+      "title": "The notes on the stave",
       "steps": [
         {
           "says": "Music climbs a ladder of five lines. Touch the notes: the higher they are written, the higher they sound.",
@@ -1532,7 +1532,7 @@
     },
     {
       "id": "if-it-squeaks",
-      "title": "The case of the squeak",
+      "title": "What to do when it squeaks",
       "steps": [
         {
           "says": "It squeaks for everybody, for me too. Do not be cross: look for the culprit, always in the same order.",
@@ -1578,7 +1578,7 @@
     },
     {
       "id": "hello-d",
-      "title": "High D, nearly in the air",
+      "title": "High D",
       "steps": [
         {"says": "Put on C: thumb and middle finger.", "show": {"press": ["t", "2"]}},
         {
@@ -1624,7 +1624,7 @@
     },
     {
       "id": "quick-ones",
-      "title": "Two in one step",
+      "title": "Quavers",
       "steps": [
         {
           "says": "Walk on the spot, and do not stop until the end. Two notes in one step: “ti-ti”.",
@@ -1718,7 +1718,7 @@
     },
     {
       "id": "jump-to-d",
-      "title": "Leaps to D",
+      "title": "Leaping to D",
       "steps": [
         {
           "says": "From B to D everything changes: thumb and index finger go up, and the middle finger comes down.",
@@ -1761,7 +1761,7 @@
     },
     {
       "id": "tongue-or-slur",
-      "title": "Together or apart",
+      "title": "Tongued notes and slurred notes",
       "steps": [
         {
           "says": "This curved line is a slur: it ties the notes together. The tongue only begins the first one.",
@@ -1818,7 +1818,7 @@
     },
     {
       "id": "only-that-bar",
-      "title": "The stone in the way",
+      "title": "How to practise a hard bar",
       "steps": [
         {
           "says": "This tune has a stone in the way. Listen, and find it with your eyes.",
@@ -1855,7 +1855,7 @@
     },
     {
       "id": "answer-me",
-      "title": "Question and answer",
+      "title": "Inventing an answer to a tune",
       "steps": [
         {
           "says": "Some tunes ask, and some answer. Close your eyes and listen.",
@@ -1898,7 +1898,7 @@
     },
     {
       "id": "right-hand-wakes-up",
-      "title": "The right hand wakes up",
+      "title": "Placing the right hand",
       "steps": [
         {
           "says": "Your right hand. Its fingers go on counting: 4, 5, 6 and 7. The thumb has no number.",
@@ -1939,7 +1939,7 @@
     },
     {
       "id": "low-e-and-d",
-      "title": "The cellar: low D",
+      "title": "Low E and low D",
       "steps": [
         {"says": "Put down E: the left hand, and fingers 4 and 5.", "find": {"notes": [76]}},
         {
@@ -1980,7 +1980,7 @@
     },
     {
       "id": "both-hands",
-      "title": "Both hands at once",
+      "title": "From G to low D: both hands at once",
       "steps": [
         {
           "says": "From G to low D three fingers come down at once. First in silence: one single tap.",
@@ -2022,7 +2022,7 @@
     },
     {
       "id": "low-f",
-      "title": "F, and what recorder is yours",
+      "title": "F on a German or a baroque recorder",
       "steps": [
         {
           "says": "Two recorders look alike, but F is different on them. Look at the fourth and the fifth hole.",
@@ -2065,7 +2065,7 @@
     },
     {
       "id": "three-in-a-bar",
-      "title": "One big, two small",
+      "title": "The waltz: bars of three beats",
       "steps": [
         {
           "says": "Some music walks, and some turns. Knees for the ONE, hands for the two and the three.",
@@ -2123,7 +2123,7 @@
     },
     {
       "id": "b-flat",
-      "title": "B flat, a knot that comes undone",
+      "title": "B flat",
       "steps": [
         {
           "says": "This little b is a flat. It lowers the note a very little: B, and B flat. Touch them.",
@@ -2177,7 +2177,7 @@
     },
     {
       "id": "in-a-round",
-      "title": "Two that chase each other",
+      "title": "Playing a canon with somebody",
       "steps": [
         {
           "says": "You know this one. Listen: each little piece comes twice.",
@@ -2222,7 +2222,7 @@
     },
     {
       "id": "f-sharp",
-      "title": "F sharp, the neighbour of G",
+      "title": "F sharp",
       "steps": [
         {
           "says": "This little grid is a sharp. It raises the note a very little: F, and F sharp. Touch them.",
@@ -2316,7 +2316,7 @@
     },
     {
       "id": "high-e",
-      "title": "The crack of the thumb",
+      "title": "High E: opening the thumb a little",
       "steps": [
         {
           "says": "Until today your thumb closed its hole, or left it. Now it learns a third thing: to open a crack.",
@@ -2360,7 +2360,7 @@
     },
     {
       "id": "d-and-high-e",
-      "title": "Between D and high E",
+      "title": "Going from D to high E",
       "steps": [
         {"says": "From D to high E nearly every finger moves. Look at both, slowly.", "find": {"notes": [86, 88]}},
         {
@@ -2395,7 +2395,7 @@
     },
     {
       "id": "light-and-heavy",
-      "title": "Heavy and light",
+      "title": "Loud and soft: light notes and heavy notes",
       "steps": [
         {
           "says": "Play a long G, and blow harder and harder.",
@@ -2464,7 +2464,7 @@
     },
     {
       "id": "c-sharp",
-      "title": "C sharp, A without a thumb",
+      "title": "C sharp",
       "steps": [
         {"says": "Put on A: thumb, 1 and 2.", "find": {"notes": [81]}},
         {"says": "Now take the thumb away, and nothing else. This is C sharp.", "find": {"notes": [85]}},
@@ -2509,7 +2509,7 @@
     },
     {
       "id": "the-other-b",
-      "title": "The secret B",
+      "title": "Another fingering for B",
       "steps": [
         {
           "says": "There is another B. Put on C, and bring down only finger 3. With the button you hear it.",
@@ -2584,7 +2584,7 @@
     },
     {
       "id": "steady-beat",
-      "title": "Nobody runs",
+      "title": "Keeping the beat in a march",
       "steps": [
         {
           "says": "Somebody walks to your music: if you run, they trip. And one runs without noticing, in the easy bars. Walk, and tap. The feet are in charge.",
@@ -2628,7 +2628,7 @@
     },
     {
       "id": "low-c",
-      "title": "Low C, everything closed",
+      "title": "Low C",
       "steps": [
         {"says": "Low D first. Is every hole well covered?", "find": {"notes": [74]}},
         {
@@ -2678,7 +2678,7 @@
     },
     {
       "id": "e-flat",
-      "title": "E flat, below and above",
+      "title": "Low and high E flat",
       "steps": [
         {"says": "Low D: finger 6 covers its two small holes.", "find": {"notes": [74]}},
         {"says": "For low E flat it covers only one of the two. Here, touch hole 6 twice.", "find": {"notes": [75]}},
@@ -2723,7 +2723,7 @@
     },
     {
       "id": "g-sharp",
-      "title": "G sharp, which is also A flat",
+      "title": "G sharp, or A flat",
       "steps": [
         {"says": "Put on A: thumb, 1 and 2.", "find": {"notes": [81]}},
         {
@@ -2769,7 +2769,7 @@
     },
     {
       "id": "high-a",
-      "title": "High A, on tiptoe",
+      "title": "High A",
       "steps": [
         {"says": "Low A: thumb, 1 and 2.", "find": {"notes": [81]}},
         {"says": "The same, with the crack of the thumb. This is high A.", "find": {"notes": [93]}},
@@ -2803,7 +2803,7 @@
     },
     {
       "id": "high-g-sharp",
-      "title": "High G sharp, one for each recorder",
+      "title": "High G sharp, in each kind of recorder",
       "steps": [
         {
           "says": "In this note the two recorders do not agree. Look at the one that is yours, and at no other.",
@@ -2829,7 +2829,7 @@
     },
     {
       "id": "count-and-come-in",
-      "title": "The orchestra begins without you",
+      "title": "Counting rests and coming in on time",
       "steps": [
         {
           "says": "Waiting is also playing. With the recorder on your chin, say the number of each bar on its first beat: ONE two three four, TWO two three four. Two bars of silence, and in you go, on the dot.",
@@ -2865,7 +2865,7 @@
     },
     {
       "id": "the-last-ones",
-      "title": "The four that were left",
+      "title": "Low C sharp and the highest B flat, B and C",
       "steps": [
         {
           "says": "With these four you have every note, from low C up to the highest C. Songs hardly ever ask for them."
@@ -2891,7 +2891,7 @@
     },
     {
       "id": "by-heart",
-      "title": "For somebody else",
+      "title": "Playing for somebody",
       "steps": [
         {
           "says": "Today you choose a piece to give to somebody: one that you like, and that is already easy, for on stage everything is a little harder. By heart, a tune is learnt in pieces, and with the ears.",
