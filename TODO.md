@@ -27,7 +27,6 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 - [ ] The alto recorder, which is another instrument with other notes: it would be another teacher
 - [ ] More pieces in two voices, to play with the person at the next desk: there are few rounds and duets
 - [ ] Two and three recorders at once, for a whole class
-- [ ] A recording of a real recorder. The voice of the guide is made with numbers
 - [ ] Recordings of children playing, with their squeaks, to see how well the app listens. Only with the permission of their families
 - [x] Drawing of both hands on the recorder
 - [x] Drawings for the lessons made with simple shapes: the pieces, the window, the pad of the finger, the marks of the holes, the double holes, the two kinds of recorder, the crack of the thumb, the cloth, a slur

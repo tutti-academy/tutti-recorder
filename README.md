@@ -34,6 +34,7 @@ teacher/             Bruno
    es.json           the same in Spanish
    ….webp            his drawings, and those of the lessons (lesson-….webp)
    voice.mp3         a few notes, for the guide of the app
+   line.mp3          the same notes, prepared to phrase with them
    model.glb         the recorder in three dimensions
 library.py           checks it all and turns it into what the app reads
 ```
@@ -50,3 +51,4 @@ We do not teach the recorder, and it shows in places. **[What is missing](TODO.m
 
 - **Our drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
 - **The recorder in three dimensions** (`teacher/model.glb`) is [Recorder - Flauta Doce Soprano](https://blendswap.com/blend/3641), by gidenilson, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We gave it other materials and fewer triangles, and the holes of the German fingering: the fourth is wider and the fifth narrower.
+- **The sound of the guide** (`teacher/voice.mp3`, `teacher/line.mp3`) is that of a real baroque soprano, of the [Versilian Community Sample Library](https://versilian-studios.com/vcsl/), in the public domain (CC0).
