@@ -1,0 +1,16 @@
+title: Suite, Op. 17 No. 1, for recorders
+title.es: Suite, op. 17 n.º 1, para flautas dulces
+subtitle: G major · Menuets
+subtitle.es: Sol mayor · Minuetos
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+about: Two minuets: a bright one in G major, another in G minor, and then the first again without repeats, as the print asks. The two flats of the second change the light, not the step.
+about.es: Dos minuetos: uno luminoso en Sol mayor, otro en Sol menor, y luego el primero otra vez sin repeticiones, como manda el grabado. Los dos bemoles del segundo cambian la luz, no el paso.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 126
+beat: 1
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

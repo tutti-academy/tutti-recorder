@@ -1,0 +1,18 @@
+title: Dances from the Danserye
+title.es: Danzas de la Danserye
+subtitle: Ronde VII · Il estoit une fillette
+subtitle.es: Ronda VII · Il estoit une fillette
+composer: Tielman Susato
+collection: For the recorder
+about: “There was a little girl”: a song so well known that people danced it. Nearly every phrase lasts two bars, and at the end of each one you breathe. In the third part the quavers go in pairs, down and up: tongue them all, short and light.
+about.es: «Érase una niña»: una canción tan conocida que se bailaba. Casi todas las frases duran dos compases, y al final de cada una se respira. En la tercera parte las corcheas van de dos en dos, abajo y arriba: pícalas todas, cortas y ligeras.
+rights: Work in the public domain: Het derde musyck boexken (Danserye), Antwerp, 1551. The four voices are those of Susato, from a transcription of the MuseScore community in the PDMX dataset, marked as in the public domain, written in notes of half their length; the third dance is a fourth higher. The instruments, the lute, the drum, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 104
+beat: 1
+key: G minor
+colours: #5b3216 #c98f3c #fff0c2
+mood: confetti
+with: Violas, Cellos, Bassoon, Lute stop, Percussion

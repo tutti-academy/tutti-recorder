@@ -1,0 +1,16 @@
+title: Suite, Op. 17 No. 4, for recorders
+title.es: Suite, op. 17 n.º 4, para flautas dulces
+subtitle: D major · Loure
+subtitle.es: Re mayor · Loure
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+about: The slow, noble cousin of the gigue: six crotchets, felt as two sways of three. Make the dotted note long and the quaver after it light, like a boat rocking.
+about.es: La prima lenta y noble de la giga: seis negras que se sienten como dos balanceos de tres. Haz larga la nota con puntillo y ligera la corchea que la sigue, como una barca que se mece.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 104
+beat: 1
+key: D major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

@@ -1,0 +1,16 @@
+title: So treiben wir den Winter aus
+title.es: So treiben wir den Winter aus
+subtitle: So we drive the winter out · Germany, 1545
+subtitle.es: Así echamos al invierno · Alemania, 1545
+composer: Traditional
+collection: For the recorder
+about: At the end of the winter, children walked through the streets singing and carried a straw man out of the town: that was the winter. The song has four lines, and each line is one breath. The second time begins softly, as if they came from another street.
+about.es: Al final del invierno los niños iban cantando por las calles y sacaban del pueblo un muñeco de paja: ese era el invierno. La canción tiene cuatro versos, y cada verso se toca con un solo aire. La segunda vez empieza suave, como si vinieran de otra calle.
+rights: Tune of 1545 in the public domain. The tune is copied from a transcription of the MuseScore community in the PDMX dataset, marked as in the public domain; the second voice, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 138
+beat: 1
+key: D minor
+colours: #2b4a6b #8fc3a1 #fff3b8
+mood: snow

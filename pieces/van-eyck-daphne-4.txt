@@ -1,0 +1,16 @@
+title: Doen Daphne
+title.es: Doen Daphne
+subtitle: Modo 4 · Der Fluyten Lust-hof, 1649
+subtitle.es: Modo 4 · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: The chase. Every part is varied twice, and in the last one there are whole bars without a rest, so plan your breaths before you begin. Towards the end the theme comes back for a moment, plain, as if to remember her.
+about.es: La persecución. Cada parte se varía dos veces, y en la última hay compases enteros sin descanso, así que decide antes dónde vas a respirar. Hacia el final vuelve por un momento el tema, desnudo, como para recordarla.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one doubtful rhythm of the fourth part has been put right, and three bar lines that are missing. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 5
+bpm: 76
+beat: 1
+key: D minor
+colours: #2b3f2a #a8a24e #fbeecb
+mood: petals

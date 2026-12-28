@@ -1,0 +1,18 @@
+title: Dances from the Danserye
+title.es: Danzas de la Danserye
+subtitle: Hoboecken dans
+subtitle.es: Hoboecken dans
+composer: Tielman Susato
+collection: For the recorder
+about: Hoboken is a village beside Antwerp, the city where Susato had his printing house. It is danced in three, and the tune starts on the last beat, as if it jumped in. In the middle it goes down to low C, and at the end of each round to C sharp: cover the holes well and blow gently.
+about.es: Hoboken es un pueblo junto a Amberes, la ciudad donde Susato tenía su imprenta. Se baila en tres, y la melodía empieza en el último pulso, como si entrara de un salto. En el centro baja hasta el Do grave, y al final de cada vuelta hasta el Do sostenido: tapa bien los agujeros y sopla con suavidad.
+rights: Work in the public domain: Het derde musyck boexken (Danserye), Antwerp, 1551. The four voices are those of Susato, from a transcription of the MuseScore community in the PDMX dataset, marked as in the public domain, written in notes of half their length; the third dance is a fourth higher. The instruments, the lute, the drum, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 126
+beat: 1
+key: D minor
+colours: #5b3216 #c98f3c #fff0c2
+mood: confetti
+with: Violas, Cellos, Bassoon, Lute stop, Percussion

@@ -1,0 +1,16 @@
+title: Prince Rupert’s Masque, for two recorders
+title.es: La mascarada del príncipe Ruperto, para dos flautas dulces
+subtitle: Prins Robbert Masco · Der Fluyten Lust-hof, 1649
+subtitle.es: Prins Robbert Masco · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: One of the very few pieces that van Eyck wrote for two recorders. It is a dance from London, named after a prince who fought on horseback. The two voices take turns: first yours has the quick notes, and afterwards it is the other one that runs. Learn both, and change with a friend.
+about.es: Una de las poquísimas piezas que Van Eyck escribió para dos flautas dulces. Es una danza de Londres con el nombre de un príncipe que combatía a caballo. Las dos voces se turnan: primero la tuya lleva las notas rápidas y después es la otra la que corre. Aprende las dos y cambiad.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland). The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 3
+bpm: 104
+beat: 1
+key: D minor
+colours: #5a3a10 #d1a13a #fff3cf
+mood: fireflies

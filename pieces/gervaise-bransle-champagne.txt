@@ -1,0 +1,18 @@
+title: Bransle de Champagne
+title.es: Bransle de Champagne
+subtitle: Numbers 9 and 10 · Sixième livre de danceries, 1555
+subtitle.es: Números 9 y 10 · Sixième livre de danceries, 1555
+composer: Claude Gervaise
+collection: For the recorder
+about: Two dances in a row, one after the other without stopping, as they were danced in a ring: two steps to a bar. Each part comes twice, and nearly always the second time is softer, like an echo; only the last one ends loud. When it goes up to the high F, open the thumb hole only a little and blow gently.
+about.es: Dos danzas seguidas, sin parar entre una y otra, como se bailaban en corro: dos pasos en cada compás. Cada parte suena dos veces, y casi siempre la segunda es más suave, como un eco; solo la última acaba fuerte. Cuando suba al Fa agudo, abre solo un poco el agujero del pulgar y sopla con suavidad.
+rights: Work in the public domain. The four voices are those of Gervaise, from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0), corrected with the print of 1555 (Attaingnant’s widow, Paris). The sharps before the end of the phrases are the ones players used to add. The instruments, the lute, the drum, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 96
+beat: 2
+key: G minor
+colours: #23402c #8fa648 #fbe9b0
+mood: confetti
+with: Violin, Violas, Bassoon, Lute stop, Percussion

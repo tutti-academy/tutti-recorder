@@ -1,0 +1,16 @@
+title: Doen Daphne
+title.es: Doen Daphne
+subtitle: Modo 3 · Der Fluyten Lust-hof, 1649
+subtitle.es: Modo 3 · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: Daphne begins to run. Two quick notes slip in among the quavers, now before, now after: say the rhythm aloud first. In the second part the tune leaps up and down over more than an octave.
+about.es: Dafne echa a correr. Entre las corcheas se cuelan dos notas rápidas, unas veces antes y otras después: di primero el ritmo en voz alta. En la segunda parte la melodía salta arriba y abajo más de una octava.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one doubtful rhythm of the fourth part has been put right, and three bar lines that are missing. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 4
+bpm: 84
+beat: 1
+key: D minor
+colours: #2b3f2a #a8a24e #fbeecb
+mood: petals

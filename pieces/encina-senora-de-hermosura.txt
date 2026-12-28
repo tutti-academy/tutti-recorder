@@ -1,0 +1,18 @@
+title: Señora de hermosura
+title.es: Señora de hermosura
+subtitle: Song from the Cancionero de Palacio, about 1500
+subtitle.es: Canción del Cancionero de Palacio, hacia 1500
+composer: Juan del Encina
+collection: For the recorder
+about: “Lady of beauty”, says the song, and it has only five notes: D, E, F, G and A. There are four lines of five bars: take a good breath and send the air slowly to the last long note. At first only a lute and a cello go with you; the second time the other strings come in, and each of them sings a tune of its own.
+about.es: Tiene solo cinco notas: Re, Mi, Fa, Sol y La. Son cuatro versos de cinco compases: toma bien el aire y mándalo despacio hasta la última nota larga. Al principio solo te acompañan un laúd y un violonchelo; la segunda vez entran las demás cuerdas, y cada una canta su propia melodía.
+rights: Work in the public domain. The four voices are those of Juan del Encina (1468–1529), from a transcription for four recorders of the MuseScore community in the PDMX dataset, marked as in the public domain. The instruments, the lute and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 126
+beat: 1
+key: D minor
+colours: #4a1f2e #b5654a #f6dcae
+mood: fireflies
+with: Violin, Violas, Cellos, Lute stop

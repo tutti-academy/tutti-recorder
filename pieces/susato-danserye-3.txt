@@ -1,0 +1,18 @@
+title: Dances from the Danserye
+title.es: Danzas de la Danserye
+subtitle: Ronde III
+subtitle.es: Ronda III
+composer: Tielman Susato
+collection: For the recorder
+about: The last one, to end the ball. The same idea comes three times in a row, each time one step lower: once you have the first, you have them all. Some of its long notes start at the end of a bar and go on into the next: do not tongue them again.
+about.es: La última, para cerrar el baile. La misma idea suena tres veces seguidas, cada vez un grado más abajo: cuando tienes la primera, las tienes todas. Algunas notas largas empiezan al final de un compás y siguen en el siguiente: no las vuelvas a picar.
+rights: Work in the public domain: Het derde musyck boexken (Danserye), Antwerp, 1551. The four voices are those of Susato, from a transcription of the MuseScore community in the PDMX dataset, marked as in the public domain, written in notes of half their length; the third dance is a fourth higher. The instruments, the lute, the drum, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 100
+beat: 1
+key: G minor
+colours: #5b3216 #c98f3c #fff0c2
+mood: confetti
+with: Violas, Clarinet, Bassoon, Lute stop, Percussion

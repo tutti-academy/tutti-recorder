@@ -1,0 +1,16 @@
+title: Menuett
+title.es: Menuett
+subtitle: Little duets
+subtitle.es: Pequeños dúos
+composer: Valentin Rathgeber
+collection: For the recorder
+about: Father Rathgeber was a monk who liked to make people laugh at table. The two recorders walk hand in hand, a third or a sixth apart. Each phrase begins on the last beat of a bar: breathe just before it.
+about.es: El padre Rathgeber era un monje al que le gustaba hacer reír en la mesa. Las dos flautas van de la mano, a distancia de tercera o de sexta. Cada frase empieza en el último pulso del compás: respira justo antes.
+rights: Work in the public domain, by Valentin Rathgeber (1682–1750). Copied from a transcription for two recorders of the MuseScore community in the PDMX dataset, marked as in the public domain; the breaths and the loud and soft are ours.
+licence: LicenseRef-Public-Domain
+level: 2
+bpm: 108
+beat: 1
+key: C major
+colours: #4b2f63 #c39ad0 #fff0cf
+mood: petals

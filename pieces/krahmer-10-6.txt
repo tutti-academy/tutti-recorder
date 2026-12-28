@@ -1,0 +1,16 @@
+title: Allegro in G
+title.es: Allegro en sol
+subtitle: For two csakans, Op. 10 No. 6
+subtitle.es: Para dos csakans, op. 10 n.º 6
+composer: Ernst Krähmer
+collection: For the recorder
+about: Two short notes and a turn, like somebody who nods and spins. When the tune comes back it is all in quavers: practise it slowly, one short note and the other three in one breath, slurred. The second recorder is the drum and the bass at once, always coming back to its low D.
+about.es: Dos notas cortas y una vuelta, como quien saluda con la cabeza y gira. Cuando la melodía vuelve va toda en corcheas: estúdiala despacio, una nota corta y las otras tres ligadas. La segunda flauta es a la vez el tambor y el bajo, y siempre regresa a su re grave.
+rights: Work in the public domain, copied for this app from a modern engraving published on IMSLP by Csakan-2011, CC BY 3.0, and compared with it note by note; the marks to breathe and a few of the loud and soft are ours.
+licence: CC-BY-3.0
+level: 3
+bpm: 76
+beat: 2
+key: G major
+colours: #3d2a55 #b07fb0 #ffeccb
+mood: petals

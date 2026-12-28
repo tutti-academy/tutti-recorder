@@ -1,0 +1,16 @@
+title: Suite, Op. 17 No. 1, for recorders
+title.es: Suite, op. 17 n.º 1, para flautas dulces
+subtitle: G major · Gavotte en rondeau
+subtitle.es: Sol mayor · Gavota en rondó
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+about: The tune of the first eight bars keeps coming home between two episodes. A gavotte starts in the middle of the bar, so feel the weight arrive on the next bar line, not on your first note.
+about.es: La melodía de los ocho primeros compases vuelve a casa entre dos episodios. La gavota empieza a mitad de compás: siente el peso en la barra siguiente, no en tu primera nota.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 63
+beat: 2
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

@@ -1,0 +1,16 @@
+title: Adagio in F
+title.es: Adagio en fa
+subtitle: For two csakans, Op. 10 No. 2
+subtitle.es: Para dos csakans, op. 10 n.º 2
+composer: Ernst Krähmer
+collection: For the recorder
+about: A quiet song for two friends. It begins with a sigh, two notes slurred and one short, and that sigh comes back all the time. Krähmer wrote it in Vienna for the csakan, a walking stick that was also a recorder. Listen to each other at the end of each phrase and breathe together.
+about.es: Una canción tranquila para dos amigos. Empieza con un suspiro, dos notas ligadas y una corta, y ese suspiro vuelve todo el tiempo. Krähmer la escribió en Viena para el csakan, un bastón que también era flauta dulce. Escuchaos al final de cada frase y respirad juntos.
+rights: Work in the public domain, copied for this app from a modern engraving published on IMSLP by Csakan-2011, CC BY 3.0, and compared with it note by note; the marks to breathe and a few of the loud and soft are ours.
+licence: CC-BY-3.0
+level: 2
+bpm: 76
+beat: 1
+key: F major
+colours: #3d2a55 #b07fb0 #ffeccb
+mood: petals

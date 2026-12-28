@@ -1,0 +1,16 @@
+title: The English Nightingale
+title.es: El ruiseñor inglés
+subtitle: Modo 3 · Der Fluyten Lust-hof, 1649
+subtitle.es: Modo 3 · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: All the bird’s little notes at once: runs, shakes and the same note over and over. Learn it slowly, four notes at a time, with a soft “did’ll did’ll”, and look for the tune, which hides in the first note of each four.
+about.es: Todas las notitas del pájaro a la vez: carreras, trinos y la misma nota una y otra vez. Apréndelo despacio, de cuatro en cuatro notas, con una lengua suave, y busca la melodía, que se esconde en la primera de cada cuatro.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one bar of the second variation, where the print does not add up, has been put right. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 5
+bpm: 72
+beat: 1
+key: C major
+colours: #1f3a33 #7fae7a #fdf3c8
+mood: fireflies

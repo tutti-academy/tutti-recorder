@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 1, for recorders
+title.es: Suite, op. 17 n.º 1, para flautas dulces
+subtitle: G major · Allemande
+subtitle.es: Sol mayor · Alemanda
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+form: two voices
+about: One recorder opens and the other answers a bar later with the same words. The semiquavers walk, they do not run: keep the long note at the start alive until they begin.
+about.es: Una flauta abre y la otra responde un compás después con las mismas palabras. Las semicorcheas caminan, no corren: mantén viva la nota larga del principio hasta que empiecen.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

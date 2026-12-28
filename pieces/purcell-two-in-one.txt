@@ -1,0 +1,19 @@
+title: Two in one upon a ground
+title.es: Dos en uno sobre un bajo
+subtitle: Dioclesian, 1690 · canon for two recorders and bass
+subtitle.es: Dioclesian, 1690 · canon para dos flautas dulces y bajo
+composer: Henry Purcell
+collection: For the recorder
+form: two voices, canon
+about: Two in one: two players with one tune. The other recorder plays exactly what you played, two bars later, and the bass repeats the same six bars from the beginning to the end. You always go first, so the other one copies you: play each idea clearly, and listen in your rests to how it comes back.
+about.es: Dos en uno: dos personas con una sola melodía. La otra flauta toca exactamente lo que tú has tocado, dos compases después, y el bajo repite los mismos seis compases de principio a fin. Tú vas siempre delante y la otra te copia: di cada idea con claridad y escucha en tus silencios cómo vuelve.
+rights: Work in the public domain. The two recorders and the ground from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0), compared with another one, and moved so that a soprano recorder reaches every note. The harpsichord, the breaths and the loud and soft are ours, CC BY-SA 4.0. The second recorder is heard here on a flute.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 112
+beat: 1
+key: G minor
+colours: #2a2440 #8a7bb5 #fbe9c6
+mood: stars
+with: Flute, Harpsichord, Cellos

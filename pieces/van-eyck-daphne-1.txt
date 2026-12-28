@@ -1,0 +1,16 @@
+title: Doen Daphne
+title.es: Doen Daphne
+subtitle: Theme · Der Fluyten Lust-hof, 1649
+subtitle.es: Tema · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: In the story, Daphne runs from Apollo and turns into a laurel tree. The song is in three, sad and quick at once. It has three parts, and each one is said twice: the second starts up on the high F, so take a full breath before it.
+about.es: En la leyenda, Dafne huye de Apolo y se convierte en laurel. La canción va en tres, triste y ligera a la vez. Tiene tres partes y cada una se dice dos veces: la segunda empieza arriba, en el fa agudo, así que respira hondo antes.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one doubtful rhythm of the fourth part has been put right, and three bar lines that are missing. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 2
+bpm: 108
+beat: 1
+key: D minor
+colours: #2b3f2a #a8a24e #fbeecb
+mood: petals

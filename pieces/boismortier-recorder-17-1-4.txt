@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 1, for recorders
+title.es: Suite, op. 17 n.º 1, para flautas dulces
+subtitle: G major · Gigue
+subtitle.es: Sol mayor · Giga
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+form: two voices
+about: A chase in 6/8: the second recorder enters two bars later with the same tune. Near the end one holds its notes while the other laughs; swap parts and find out which is harder.
+about.es: Una persecución en 6/8: la segunda flauta entra dos compases después con la misma melodía. Cerca del final una sostiene sus notas mientras la otra se ríe; cambiad de voz y ved cuál es más difícil.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 77.3333
+beat: 1.5
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

@@ -1,0 +1,18 @@
+title: First Suite
+title.es: Primera suite
+subtitle: Bourrée · Premier recueil, about 1732
+subtitle.es: Bourrée · Premier recueil, hacia 1732
+composer: Esprit Philippe Chédeville
+collection: For the recorder
+about: The liveliest one: almost a whole scale comes running down from the high G. In the second half the bass stops and leaves you alone for a moment, jumping between G and D. Keep counting!
+about.es: La más viva: casi una escala entera baja corriendo desde el sol agudo. En la segunda mitad el bajo se calla y te deja un momento a solas, saltando entre el sol y el re. ¡No dejes de contar!
+rights: Work in the public domain, copied for this app from the old print: Premier recueil de vaudevilles, menuets, contredanses et autres airs choisis pour la musette, Paris, about 1732 (library of Toulouse, in the Internet Archive). The print does not say who chose the tunes; it was sold by Chédeville the elder. The tune and the bass are those of the print, the tune an octave higher, as a soprano recorder sounds; four small signs that look like a v are left out. The right hand of the harpsichord is ours, worked out from the figures of the print, and so are the breaths and the loud and soft, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 152
+beat: 1
+key: C major
+colours: #3f4f2a #b9a64c #fff4cf
+mood: petals
+with: Harpsichord, Bassoon

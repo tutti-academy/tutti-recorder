@@ -1,0 +1,16 @@
+title: The English Nightingale
+title.es: El ruiseñor inglés
+subtitle: Theme · Der Fluyten Lust-hof, 1649
+subtitle.es: Tema · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: An English song about a nightingale that sings in the wood. In the second half the bird itself comes: a long note, then the same note again and again, now nearer and now farther away. The last long note is only for the end.
+about.es: Una canción inglesa sobre un ruiseñor que canta en el bosque. En la segunda mitad aparece el propio pájaro: una nota larga y luego la misma nota una y otra vez, a ratos más cerca y a ratos más lejos. La última nota larga es solo para el final.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one bar of the second variation, where the print does not add up, has been put right. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 3
+bpm: 96
+beat: 1
+key: C major
+colours: #1f3a33 #7fae7a #fdf3c8
+mood: fireflies

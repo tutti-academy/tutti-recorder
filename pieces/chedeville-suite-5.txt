@@ -1,0 +1,18 @@
+title: First Suite
+title.es: Primera suite
+subtitle: D’une main je tiens mon pot · Premier recueil, about 1732
+subtitle.es: D’une main je tiens mon pot · Premier recueil, hacia 1732
+composer: Esprit Philippe Chédeville
+collection: For the recorder
+about: “In one hand I hold my jug”: a song for the table. It starts on the low G twice, like somebody knocking on the wood, and goes up a whole octave before the end.
+about.es: «En una mano tengo mi jarra»: una canción para la mesa. Empieza con dos soles graves, como quien golpea la madera, y antes del final ha subido una octava entera.
+rights: Work in the public domain, copied for this app from the old print: Premier recueil de vaudevilles, menuets, contredanses et autres airs choisis pour la musette, Paris, about 1732 (library of Toulouse, in the Internet Archive). The print does not say who chose the tunes; it was sold by Chédeville the elder. The tune and the bass are those of the print, the tune an octave higher, as a soprano recorder sounds; four small signs that look like a v are left out. The right hand of the harpsichord is ours, worked out from the figures of the print, and so are the breaths and the loud and soft, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 2
+bpm: 138
+beat: 1
+key: C major
+colours: #3f4f2a #b9a64c #fff4cf
+mood: petals
+with: Harpsichord, Bassoon

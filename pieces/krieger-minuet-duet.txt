@@ -1,0 +1,16 @@
+title: Minuet in A minor, for two
+title.es: Minueto en la menor, para dos
+subtitle: Sechs musicalische Partien, 1697 · originally for harpsichord
+subtitle.es: Sechs musicalische Partien, 1697 · original para clave
+composer: Johann Krieger
+collection: For the recorder
+about: When one of the two holds a long note the other one walks, a step on each beat, so that the music never stops. The tune says something and repeats it one step lower, like an echo. Learn both parts: the lower one is a tune too.
+about.es: Cuando una de las dos sostiene una nota larga la otra camina, un paso en cada pulso, y así la música nunca se para. La melodía dice algo y lo repite un grado más abajo, como un eco. Aprended las dos partes: la de abajo también es una melodía.
+rights: Work in the public domain, from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0). Arranged for two recorders for this app: the second one has the left hand of the harpsichord, two or three octaves higher. The arrangement, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 108
+beat: 1
+key: A minor
+colours: #3a2f28 #b08d63 #f7ebd0
+mood: fireflies

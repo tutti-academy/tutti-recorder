@@ -1,0 +1,16 @@
+title: Adagio in E minor
+title.es: Adagio en mi menor
+subtitle: For two csakans, Op. 10 No. 7
+subtitle.es: Para dos csakans, op. 10 n.º 7
+composer: Ernst Krähmer
+collection: For the recorder
+about: The saddest of the set, in E minor. One recorder holds a long note while the other walks below: keep the air steady and let the other one be heard. Watch the D sharp, which is always just under the E; at the end one recorder climbs while the other comes down to rest.
+about.es: El más triste de la colección, en mi menor. Una flauta aguanta una nota larga mientras la otra camina por debajo: mantén el aire firme y deja que se oiga a la otra. Cuidado con el re sostenido, que está siempre justo debajo del mi; al final una flauta sube mientras la otra baja a descansar.
+rights: Work in the public domain, copied for this app from a modern engraving published on IMSLP by Csakan-2011, CC BY 3.0, and compared with it note by note; the marks to breathe and a few of the loud and soft are ours.
+licence: CC-BY-3.0
+level: 3
+bpm: 72
+beat: 1
+key: E minor
+colours: #3d2a55 #b07fb0 #ffeccb
+mood: petals

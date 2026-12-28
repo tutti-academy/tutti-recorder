@@ -1,0 +1,16 @@
+title: Suite, Op. 17 No. 4, for recorders
+title.es: Suite, op. 17 n.º 4, para flautas dulces
+subtitle: D major · Paysanne
+subtitle.es: Re mayor · Paysanne
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+about: Peasants in heavy shoes: two minims stamp, and the rest turns round and round. The second half says one bar three times, with the middle one a little different. Watch out for it, it is easy to miss.
+about.es: Campesinos con zuecos: dos blancas dan el pisotón y lo demás da vueltas y vueltas. La segunda mitad dice un compás tres veces, con el de en medio un poco distinto. Ojo con él, es fácil pasarlo por alto.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 2
+key: D major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

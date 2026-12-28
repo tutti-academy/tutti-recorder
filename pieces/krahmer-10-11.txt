@@ -1,0 +1,16 @@
+title: Duettino in F
+title.es: Duettino en fa
+subtitle: For two csakans, Op. 10 No. 11
+subtitle.es: Para dos csakans, op. 10 n.º 11
+composer: Ernst Krähmer
+collection: For the recorder
+about: A boat song in six quavers, with two big beats in each bar. First you have the tune and your friend rocks below; then you change places. In the middle there is a joke: one plays a note, the other answers in the gap. Count well there and do not laugh too soon.
+about.es: Una canción de barca en seis corcheas, con dos pulsos grandes en cada compás. Primero llevas tú la melodía y tu amigo mece por debajo; luego os cambiáis. En medio hay una broma: uno toca una nota y el otro contesta en el hueco. Ahí cuenta bien y no te rías antes de tiempo.
+rights: Work in the public domain, copied for this app from a modern engraving published on IMSLP by Csakan-2011, CC BY 3.0, and compared with it note by note; the marks to breathe and a few of the loud and soft are ours. The engraving marks where a repeat of the second half begins but not where it ends, so here that half is played once.
+licence: CC-BY-3.0
+level: 3
+bpm: 77.3333
+beat: 1.5
+key: F major
+colours: #3d2a55 #b07fb0 #ffeccb
+mood: petals

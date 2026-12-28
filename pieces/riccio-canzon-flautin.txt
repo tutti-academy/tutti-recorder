@@ -1,0 +1,18 @@
+title: Canzona for a little flute
+title.es: Canzona para una flautita
+subtitle: Canzon a una flautin, Venice, about 1620
+subtitle.es: Canzon a una flautin, Venecia, hacia 1620
+composer: Giovanni Battista Riccio
+collection: For the recorder
+about: “Flautin” is the little flute: yours. In Venice they played this kind of piece in church, with an organ. It is like a conversation with many short ideas: some come back softly, as an echo, and twice everything changes to a dance in three. Breathe between one idea and the next, as when you speak.
+about.es: «Flautin» es la flauta pequeña: la tuya. En Venecia se tocaban piezas así en la iglesia, con un órgano. Es como una conversación con muchas ideas cortas: algunas vuelven suaves, como un eco, y dos veces todo cambia y se vuelve una danza en tres. Respira entre una idea y la siguiente, como cuando hablas.
+rights: Work in the public domain. Tune and bass from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0). For this app the parts in three are written in shorter notes, two notes have a sharp that a player of the time would add, and one sharp of the bass, which was a wrong reading, is taken away. The chords of the organ and of the lute, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 88
+beat: 1
+key: F major
+colours: #4b1f2a #c9853f #ffeac0
+mood: sparks
+with: Bassoon, Organ, Lute stop

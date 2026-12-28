@@ -1,0 +1,16 @@
+title: The English Nightingale
+title.es: El ruiseñor inglés
+subtitle: Modo 2 · Der Fluyten Lust-hof, 1649
+subtitle.es: Modo 2 · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: The tune is still there, but now it jumps: a high note, and two or three low ones below that answer it like another bird. Play the high ones singing and the low ones light. When the B and the G knock, it is the nightingale again.
+about.es: La melodía sigue ahí, pero ahora salta: una nota aguda y, debajo, dos o tres graves que le contestan como otro pájaro. Toca las agudas cantando y las graves ligeras. Cuando llaman el si y el sol, es otra vez el ruiseñor.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one bar of the second variation, where the print does not add up, has been put right. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 4
+bpm: 88
+beat: 1
+key: C major
+colours: #1f3a33 #7fae7a #fdf3c8
+mood: fireflies

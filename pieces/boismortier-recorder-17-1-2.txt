@@ -1,0 +1,16 @@
+title: Suite, Op. 17 No. 1, for recorders
+title.es: Suite, op. 17 n.º 1, para flautas dulces
+subtitle: G major · Rigaudon
+subtitle.es: Sol mayor · Rigodón
+composer: Joseph Bodin de Boismortier
+collection: For the recorder
+about: A sailors’ dance from Provence, two big steps in a bar. It climbs like a bugle call; keep the crotchets short and the repeated notes cheerful.
+about.es: Un baile de marineros de Provenza, dos pasos grandes por compás. Sube como un toque de corneta: negras cortas y notas repetidas con alegría.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence. For the recorder everything is a fifth higher than it was printed, and the marks to breathe are ours.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 2
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

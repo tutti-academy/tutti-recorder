@@ -1,0 +1,18 @@
+title: Schiarazula Marazula
+title.es: Schiarazula Marazula
+subtitle: Il primo libro de balli, 1578 · with drum
+subtitle.es: Il primo libro de balli, 1578 · con tambor
+composer: Giorgio Mainerio
+collection: For the recorder
+about: A dance from Friuli, in the north of Italy, with only six notes: G, A, B, C, D and E. The drum calls you, and you go round three times: the first almost alone, then with a viola and a lute, and at last with a tambourine too. Keep the three equal notes short, like steps on a wooden floor.
+about.es: Una danza del Friul, en el norte de Italia, con solo seis notas: Sol, La, Si, Do, Re y Mi. El tambor te llama y das tres vueltas: la primera casi a solas, luego con una viola y un laúd, y al final también con una pandereta. Haz cortas las tres notas iguales, como pasos en un suelo de madera.
+rights: Tune in the public domain, copied from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0), and moved a fourth down, to A minor, where all its notes are easy. The drone, the second voice, the lute, the drum, the breaths and the loud and soft are ours, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 1
+bpm: 138
+beat: 1
+key: A minor
+colours: #5a2418 #d0762f #ffe3a8
+mood: sparks
+with: Cellos, Violas, Lute stop, Percussion

@@ -1,0 +1,16 @@
+title: Two Ländler
+title.es: Dos ländler
+subtitle: For two csakans, Op. 10 No. 12
+subtitle.es: Para dos csakans, op. 10 n.º 12
+composer: Ernst Krähmer
+collection: For the recorder
+about: A Ländler is a country dance from the mountains of Austria, the grandmother of the waltz: three beats, and the first one is a stamp. Krähmer played it on the csakan, a walking stick with a recorder inside. In the second dance the little notes are quick, just before the beat.
+about.es: Un ländler es una danza campesina de las montañas de Austria, la abuela del vals: tres pulsos, y el primero es un pisotón. Krähmer lo tocaba con el csakan, un bastón de paseo con una flauta dulce dentro. En la segunda danza las notas pequeñas son rápidas, justo antes del pulso.
+rights: Work in the public domain, copied for this app from a modern engraving published on IMSLP by Csakan-2011, CC BY 3.0, and compared with it note by note; the marks to breathe and a few of the loud and soft are ours. The set has a third one, which goes too high for the soprano recorder at school.
+licence: CC-BY-3.0
+level: 2
+bpm: 144
+beat: 1
+key: C major
+colours: #3d2a55 #b07fb0 #ffeccb
+mood: petals

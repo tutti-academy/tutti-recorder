@@ -1,0 +1,16 @@
+title: Doen Daphne
+title.es: Doen Daphne
+subtitle: Modo 2 · Der Fluyten Lust-hof, 1649
+subtitle.es: Modo 2 · Der Fluyten Lust-hof, 1649
+composer: Jacob van Eyck
+collection: For the recorder
+about: The same tune with quavers between its steps. Keep the three beats of the theme in your head and let the little notes fall inside them. The low D and C must speak softly: warm air, and all the holes well closed.
+about.es: La misma melodía con corcheas entre sus pasos. Lleva por dentro los tres pulsos del tema y deja que las notas pequeñas caigan en su sitio. El re y el do graves tienen que hablar suave: aire caliente y todos los agujeros bien cerrados.
+rights: Work in the public domain, copied note by note for this app from the first print, Der Fluyten Lust-hof, Amsterdam, 1649, in the facsimile of the National Library of Scotland (scan: CC BY-NC-SA 2.5 Scotland); one doubtful rhythm of the fourth part has been put right, and three bar lines that are missing. The breaths and the loud and soft are ours. Our copy is CC BY-SA 4.0.
+licence: CC-BY-NC-SA-2.5
+level: 3
+bpm: 96
+beat: 1
+key: D minor
+colours: #2b3f2a #a8a24e #fbeecb
+mood: petals
