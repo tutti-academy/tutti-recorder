@@ -60,6 +60,7 @@ TUTOR, PICTURE, SOUND = (
 TRIANGLES = 80_000  # of the model of an instrument
 WIDEST = 1600  # pixels of a drawing: once decoded, it takes four bytes for each one
 LONGEST = 1200  # seconds: half an hour of music, once decoded, does not fit in a phone
+FORMS = ["two voices", "canon", "fugue", "counterpoint"]  # how the voices of a piece go together
 MOODS = ["fireflies", "stars", "snow", "petals", "bubbles", "confetti", "sparks", "none"]
 FINGERS = ("thumb", "index", "middle", "ring", "little")
 PART, PIC = "^[a-z0-9][a-z0-9-]{0,15}$", "^lesson-[a-z0-9-]{1,23}$"
@@ -245,6 +246,7 @@ SCHEMAS = {
         subtitle=SAID["subtitle"],
         composer=text(100),
         collection=text(60),
+        forms=many({"enum": FORMS}, len(FORMS)),
         kids=YES,
         level=number(1, 5, "integer"),
         duration=number(1, LONGEST),
@@ -382,6 +384,21 @@ SCHEMAS = {
                 ),
                 40,
                 1,
+            ),
+            line=record(  # the notes in line.mp3, with which it phrases
+                "tones vibrato",
+                tones=many(
+                    record(
+                        "midi at cycle cycles",
+                        midi=number(0, 127),
+                        at=number(0, 60),
+                        cycle=number(4, 4000, "integer"),
+                        cycles=number(1, 100000, "integer"),
+                    ),
+                    40,
+                    1,
+                ),
+                vibrato=many(number(-10, 10), 2000),
             ),
         ),
         places={  # left, top and width of each drawing over the one it goes on, in hundredths
@@ -1060,7 +1077,7 @@ def grade(notes, sec, fifths, scale):
 # ── What the maker writes ───────────────────────────────────────────────────────────────────────
 
 ABOUT_LIBRARY = "id name about by contact language licence rights credits instrument moved withdrawn".split()
-ABOUT_PIECE = "title subtitle composer collection about licence rights credits source level children bpm beat starts key colours mood with instrument".split()
+ABOUT_PIECE = "title subtitle composer collection form about licence rights credits source level children bpm beat starts key colours mood with instrument".split()
 MORE = (
     "map",
     "played",
@@ -1337,6 +1354,11 @@ class Piece:
             "range": [min(tune), max(tune)],
             "contour": [n[2] for n in s.notes[::k]][:32],
         }
+        if "form" in said:
+            card["forms"] = list(dict.fromkeys(filter(None, map(str.strip, said["form"].lower().split(",")))))
+            odd = [x for x in card["forms"] if x not in FORMS]
+            if odd:
+                raise Fault(f"form: {odd[0]}? It is one or several of these, with commas: {', '.join(FORMS)}")
         if two:
             card["duo"] = True
         elif "backing.mp3" not in self.files:
@@ -1665,7 +1687,7 @@ def tutor(files, languages):
                     return f"{n}: {'×'.join(map(str, webp(b)))} pixels, and the most is {WIDEST}"
             except Fault as e:
                 return f"{n}: {e}"
-        elif n not in ("voice.mp3", "model.glb"):
+        elif n not in ("voice.mp3", "line.mp3", "model.glb"):
             return f"{n}: it has no use here"
     t = x.get("teacher.json")
     if not t:
@@ -1719,6 +1741,20 @@ def tutor(files, languages):
             n["at"] + n["loop"][1] > long or n["loop"][0] >= n["loop"][1] for n in i["tones"]
         ):
             return "instrument.tones: some of them are not inside voice.mp3 (a minute at the most)"
+    if ("line" in i) != ("line.mp3" in files):
+        return "instrument.line and line.mp3 go together: the notes with which the guide phrases, and where each one is"
+    if "line" in i:
+        if "tones" not in i:
+            return "instrument.line: voice.mp3 is needed as well, for a note alone and for chords"
+        try:
+            long = mp3(files["line.mp3"])[1]
+        except Fault as e:
+            return f"line.mp3: {e}"
+        L = i["line"]["tones"]
+        if long > 60 or any(n["at"] + n["cycle"] * n["cycles"] / 44100 > long for n in L):
+            return "instrument.line: some of them are not inside line.mp3 (a minute at the most)"
+        if [n["midi"] for n in L] != sorted({n["midi"] for n in L}):
+            return "instrument.line: its notes go from the lowest to the highest"
     all_ = set(spoken(t))
     for lang in languages:
         said = x.get(f"{lang}.json", {})
