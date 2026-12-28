@@ -19,3 +19,10 @@ licence: GPL-3.0-only
 
 # The instrument of the pieces that do not say another
 instrument: Recorder
+
+# Works of Tutti Flute that are also for this instrument: they are only named here, and live there
+also: btmusicbooks:mozart-ave-verum, btmusicbooks:rameau-minuet-a-minor, btmusicbooks:krieger-minuet-a-minor, btmusicbooks:bach-piece-131,
+  btmusicbooks:bach-minuet-120, btmusicbooks:davidson-p75-1, btmusicbooks:davidson-p39-1, btmusicbooks:davidson-p50-1, btmusicbooks:aguas-tyne,
+  btmusicbooks:purcell-new-minuet, btmusicbooks:bach-goldberg-canon-6, btmusicbooks:lasso-o-maria-clausus-hortus, btmusicbooks:satie-gymnopedie-1,
+  btmusicbooks:bach-minuet-116, btmusicbooks:bach-little-prelude-941, btmusicbooks:bach-minuet-814, btmusicbooks:ave-maria, btmusicbooks:popp-387-p10-1,
+  btmusicbooks:popp-387-p7-8, btmusicbooks:popp-387-p7-2, btmusicbooks:popp-387-p6-6
