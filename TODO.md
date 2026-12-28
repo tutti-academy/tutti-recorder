@@ -21,7 +21,7 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 
 ## Not there yet
 
-- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the songs of the course; the family of the recorder; how it is looked after
+- [ ] **More questions** in the exams (`exams`): they need no drawing and no music, only asking only what somebody needs to play or to read better, in words that are understood without having seen the lesson (“What is worth asking”, in [the design of the exams](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/design/exams.md)). Nothing about composers, dates or other instruments. What is asked nowhere yet: a joint that is stiff, warming the head before playing, how to tune with the others by pulling the head out a little
 - [ ] More songs with only four notes, B to C: there are three
 - [ ] **Baroque music**: a second part of the course for the Baroque recorder, with easy pieces of Hotteterre, Van Eyck, Telemann… It needs somebody who knows that music
 - [ ] The alto recorder, which is another instrument with other notes: it would be another teacher

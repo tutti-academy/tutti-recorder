@@ -747,7 +747,7 @@
         {
           "says": "One of these airs makes it sing. Which one?",
           "ask": {
-            "ask": "What air does the recorder want?",
+            "ask": "With which air does the recorder sound well?",
             "say": [
               "Warm and slow, as if to mist a window",
               "Cold and strong, as if to put out a fire",
@@ -822,9 +822,9 @@
           }
         },
         {
-          "says": "I am in front of you. My left hand goes above, and you see it on the right of the drawing.",
+          "says": "You and I are face to face: what is on the right for you is on the left for me.",
           "ask": {
-            "ask": "Which hand is above?",
+            "ask": "Which hand do I have on top?",
             "say": ["The left one", "The right one"],
             "why": "Always the left one, also if you write with it.",
             "picture": "lesson-hands"
@@ -1333,7 +1333,7 @@
         {
           "says": "The first hole is open, and the second one is covered.",
           "ask": {
-            "ask": "Which finger is in front?",
+            "ask": "Which finger covers the second hole?",
             "say": ["The middle finger, on its own hole", "The index finger, that has slid down"],
             "why": "No finger ever changes its hole. The index finger only waits, up in the air."
           }
@@ -1829,7 +1829,7 @@
           "ask": {
             "ask": "Which bar is the hard one?",
             "say": ["The second one", "The first one", "The third one"],
-            "why": "It is all leaps, and B and C change places in it.",
+            "why": "It has two leaps, and between them B and C, where one finger goes up and another comes down.",
             "music": "G4 A4 B4 G4 | D5 B4 C5 A4 | B4 A4 G4:2"
           }
         },
@@ -1943,7 +1943,7 @@
       "steps": [
         {"says": "Put down E: the left hand, and fingers 4 and 5.", "find": {"notes": [76]}},
         {
-          "says": "Here are the last holes. Two of them are double: a big one and a small one, side by side.",
+          "says": "Here are the last holes. Two of them are double: a big one and a small one, side by side. On some simple recorders they are single, and it does not matter.",
           "picture": "lesson-double"
         },
         {"says": "Finger 6 covers its two small holes at once. Now you have D.", "find": {"notes": [74]}},
@@ -1995,7 +1995,7 @@
         {
           "says": "Same name, and very different air.",
           "ask": {
-            "ask": "Which one wants the slowest air?",
+            "ask": "Low D and high D: which one is played with the slower air?",
             "say": ["The low one", "The high one"],
             "why": "The longer the tube, the slower the air."
           }
@@ -2136,7 +2136,7 @@
         {
           "says": "From A to B flat the fingers cross.",
           "ask": {
-            "ask": "Which one goes up while two others come down?",
+            "ask": "Which finger goes up while two others come down?",
             "say": ["The middle finger", "The index finger", "The thumb"],
             "why": "Up goes 2, and down come 3 and 4. All three, at the same moment."
           }
@@ -2233,7 +2233,7 @@
         {
           "says": "It is easy to mix them up.",
           "ask": {
-            "ask": "Which finger is up in F sharp, and down in F?",
+            "ask": "Which finger is lifted in F sharp, and covers its hole in F?",
             "say": ["The right index finger", "The left ring finger", "The left thumb"],
             "why": "Finger 4 open: F sharp. Finger 4 closed: F."
           }
@@ -2250,7 +2250,7 @@
         {
           "says": "The sharp is at the beginning of the line. There is only one, on the place of F.",
           "ask": {
-            "ask": "Which notes does it change?",
+            "ask": "Which notes are played sharp?",
             "say": ["Every F of the song", "Only the first F", "Every note"],
             "why": "It is written once, and it is good to the end. One has to remember it!",
             "music": "G4 F#4 E4 F#4",
@@ -2275,7 +2275,7 @@
         {
           "says": "A crotchet lasts one step.",
           "ask": {
-            "ask": "And with a dot?",
+            "ask": "How long does a dotted crotchet last?",
             "say": ["A step and a half", "Two steps", "Half a step"],
             "why": "The dot is worth half of the note. The short one after it fills the second step.",
             "music": "B4:1.5 B4:0.5"
@@ -2398,9 +2398,9 @@
       "title": "Heavy and light",
       "steps": [
         {
-          "says": "Blow a long G, and push it harder and harder. Listen to what happens.",
+          "says": "Play a long G, and blow harder and harder.",
           "ask": {
-            "ask": "What does the note do?",
+            "ask": "What happens to the note?",
             "say": ["It goes up, and out of tune", "It gets louder, and that is all", "It goes flat"],
             "why": "On the recorder one does not play loud and soft with the air, but with the length of the notes."
           }
@@ -2492,7 +2492,7 @@
         {
           "says": "Two sharps at the beginning. Which ones?",
           "ask": {
-            "ask": "What do they change?",
+            "ask": "Which notes are played sharp?",
             "say": ["Every F and every C", "Only one F and one C", "G and D"],
             "why": "They are written on the place of F and on the place of C, and are good for the whole song.",
             "music": "D4 F#4 A4 C#5",
@@ -2527,8 +2527,8 @@
         {
           "says": "After it, where do you go?",
           "ask": {
-            "ask": "Which B do you use in C, B, C?",
-            "say": ["The secret one", "The usual one"],
+            "ask": "In C, B, C, with which fingers do you play B?",
+            "say": ["With the thumb, 2 and 3: the secret B", "With the thumb and 1: the usual one"],
             "why": "Between two Cs, the secret one. If A comes after it, the usual one."
           }
         },
@@ -2685,8 +2685,8 @@
         {
           "says": "How does the finger do it?",
           "ask": {
-            "ask": "What does finger 6 do from D to E flat?",
-            "say": ["It rolls to one side, and opens the small hole", "It goes away"],
+            "ask": "When you go from low D to low E flat, what does finger 6 do?",
+            "say": ["It rolls to one side, and opens the small hole", "It lifts completely"],
             "why": "The finger does not lift: it only leans. That is what the double holes are for.",
             "picture": "lesson-double"
           }
@@ -2956,12 +2956,12 @@
         },
         {
           "ask": "How does each note begin?",
-          "say": ["With the tongue, saying “doo” without the voice", "With a push of the belly", "Lifting all the fingers", "Taking a breath"],
+          "say": ["With the tongue, whispering “too”", "With a push of the belly", "Lifting all the fingers", "Taking a breath"],
           "why": "The air does not stop: it is the tongue that opens the door."
         },
         {
-          "ask": "It squeaks. What is it almost always?",
-          "say": ["A finger that does not cover its hole, or too much air", "That the recorder is broken", "That it is dirty outside", "That the note is too long"],
+          "ask": "The recorder squeaks. What is the cause almost always?",
+          "say": ["A finger that does not cover its hole, or too much air", "It is dirty outside", "The note is too long"],
           "why": "Look at the thumb first: it is the one that moves without being noticed."
         },
         {
@@ -2972,10 +2972,10 @@
         {
           "ask": "How are the holes covered?",
           "say": ["With the soft part of the finger", "With the very tip and the nail", "With the middle of the finger"],
-          "why": "Without squeezing: if the hole is printed on the skin, it is too much."
+          "why": "Without squeezing: a round mark on the skin, and a very light one, is enough."
         },
         {
-          "ask": "Why are the last holes double?",
+          "ask": "Why are there two holes side by side, a big one and a small one, for the last fingers?",
           "say": ["Covering only one of the two gives another note", "So that more air comes out", "For left-handed people", "They are only an ornament"],
           "why": "That is how the low sharps are made."
         },
@@ -2985,9 +2985,9 @@
           "why": "A crack, and no more: the less it opens, the clearer it sounds."
         },
         {
-          "ask": "What do you do with a plastic recorder that is dirty?",
-          "say": ["Wash it with lukewarm water and soap", "Put it in the oven", "Scrub it with wire", "Nothing: it cannot be washed"],
-          "why": "A wooden one, never: it is only dried."
+          "ask": "How do you wash a plastic recorder?",
+          "say": ["With lukewarm water and soap", "With boiling water", "With alcohol", "Only with a dry cloth"],
+          "why": "Boiling water bends it. And a wooden one is never washed: it is only dried."
         },
         {
           "ask": "Water has gathered inside and it sounds hoarse. What do you do?",
@@ -2995,14 +2995,72 @@
           "why": "The water goes away with the air. And nothing touches the window: its edge makes the sound. Warm the head in your hands before playing."
         },
         {
-          "ask": "Which of these recorders is the smallest?",
-          "say": ["The sopranino", "The soprano", "The alto", "The tenor"],
-          "why": "The one of school is the soprano."
+          "ask": "There are two kinds of school recorder, the German one and the baroque one, and F has other fingers in each. How do you know whether yours is German?",
+          "say": ["The fifth hole in front is smaller than the fourth", "The fourth hole in front is smaller than the fifth", "It has no hole behind"],
+          "why": "In the baroque one it is the other way round: the small one is the fourth."
+        }
+      ]
+    },
+    {
+      "id": "playing",
+      "title": "Playing your recorder",
+      "says": "What to do with the fingers, the tongue and the air when something does not come out",
+      "level": 2,
+      "questions": [
+        {
+          "ask": "You want a low C, and a high squeak comes out. What do you do?",
+          "say": ["Blow more softly, and look for a hole that is not well covered", "Blow harder", "Lift the thumb a little"],
+          "why": "The low notes need very little air, and all the holes closed."
         },
         {
-          "ask": "There are two kinds of school recorder. What are they called?",
-          "say": ["German and baroque", "French and Italian", "The long one and the short one", "Of wind and of reed"],
-          "why": "The F has other fingers in each of them."
+          "ask": "High E squeaks. What do you change?",
+          "say": ["The crack of the thumb: thinner", "The crack of the thumb: wider", "The right little finger: down"],
+          "why": "The less the thumb opens, the clearer it sounds."
+        },
+        {
+          "ask": "From which note on does the thumb open only a crack?",
+          "say": ["From high E up", "From B up", "From low E up"],
+          "why": "In the notes below it, the thumb covers its hole or leaves it."
+        },
+        {
+          "ask": "Going from B to C, another note is heard for a moment. Why?",
+          "say": ["One finger arrives later than the other", "There is too little air", "The recorder is cold"],
+          "why": "One finger goes up while the other goes down: they have to move at once."
+        },
+        {
+          "ask": "A phrase ends, and you want to finish softly. What do you do?",
+          "say": ["Lighter and shorter notes, with the same air", "Blow less and less", "Lift a finger"],
+          "why": "With less air, a recorder goes down and sounds out of tune."
+        },
+        {
+          "ask": "The key signature has one flat. Which notes do you play flat?",
+          "say": ["Every B", "Every F", "Only the first B"],
+          "why": "High or low, in the whole piece."
+        },
+        {
+          "ask": "You have B flat to play. Which finger of the left hand stays up?",
+          "say": ["The middle one, number 2", "The index, number 1", "The ring one, number 3"],
+          "why": "The first and the third close their holes, and the second one stays between them, in the air."
+        },
+        {
+          "ask": "Low D comes out rough. How does it begin?",
+          "say": ["With a soft “doo”", "With a strong “too”", "Without the tongue"],
+          "why": "The lower the note, the softer the tongue and the air."
+        },
+        {
+          "ask": "You play a round with somebody else. What does the second one play?",
+          "say": ["The same tune, beginning later", "Another tune, at the same time", "The same tune, at the same time"],
+          "why": "That is why one has to count and not wait for the other."
+        },
+        {
+          "ask": "Each bar of a minuet has three beats. On which one do you lean a little?",
+          "say": ["On the first one", "On the second one", "On the three of them"],
+          "why": "One leans, and the other two are light."
+        },
+        {
+          "ask": "One bar goes wrong every time. What helps most?",
+          "say": ["That bar alone, slowly, and then with those beside it", "The whole piece from the beginning, again and again", "The whole piece, faster"],
+          "why": "It is repeated only where it is needed, and then it is sewn to the rest."
         }
       ]
     },
@@ -3033,7 +3091,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Frère Jacques", "Mary Had a Little Lamb", "Twinkle, Twinkle, Little Star", "When the Saints Go Marching In"],
-          "why": "Each little idea is said twice: that is why it works as a canon.",
+          "why": "Each idea comes twice, and they all sound well together: that is why it is sung as a canon.",
           "music": "G4 A4 B4 G4 | G4 A4 B4 G4 | B4 C5 D5:2 | B4 C5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -3096,7 +3154,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Mary Had a Little Lamb", "Ode to Joy", "Jingle Bells", "Twinkle, Twinkle, Little Star"],
-          "why": "Down three steps and up again, and the first note three times.",
+          "why": "Two steps down and up again, and the first note three times.",
           "music": "B4 A4 G4 A4 | B4 B4 B4:2 | A4 A4 A4:2 | B4 D5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -3119,142 +3177,6 @@
           "key": 1,
           "meter": [3, 4],
           "bpm": 88
-        }
-      ]
-    },
-    {
-      "id": "the-orchestra",
-      "title": "The orchestra",
-      "says": "Its instruments, its families, and who does what in it",
-      "level": 2,
-      "questions": [
-        {
-          "ask": "Which of these is a string instrument?",
-          "say": ["The cello", "The oboe", "The trombone", "The timpani"],
-          "why": "It is played with a bow, and it rests on the floor between the knees."
-        },
-        {
-          "ask": "Which of these is a brass instrument?",
-          "say": ["The trombone", "The clarinet", "The cello", "The saxophone"],
-          "why": "In the brass the lips vibrate inside a mouthpiece. A saxophone is made of brass, but it sounds with a reed."
-        },
-        {
-          "ask": "Which of these is a woodwind instrument?",
-          "say": ["The clarinet", "The trumpet", "The viola", "The xylophone"],
-          "why": "The flute, the oboe, the clarinet and the bassoon are the woodwind of the orchestra."
-        },
-        {
-          "ask": "Which of these is a percussion instrument?",
-          "say": ["The timpani", "The double bass", "The oboe", "The trumpet"],
-          "why": "Large drums that are tuned: each one gives a note."
-        },
-        {
-          "ask": "Which one gives the A for the orchestra to tune?",
-          "say": ["The oboe", "The flute", "The timpani", "The harp"],
-          "why": "Its sound is steady and easy to hear among the others."
-        },
-        {
-          "ask": "Which is the largest of the violin family, and the lowest?",
-          "say": ["The double bass", "The cello", "The viola", "The violin"],
-          "why": "It is played standing up, or on a high stool."
-        },
-        {
-          "ask": "What family does the saxophone belong to?",
-          "say": ["Woodwind", "Brass", "Strings", "Percussion"],
-          "why": "What counts is how it sounds, and not what it is made of: it has a reed, like the clarinet."
-        },
-        {
-          "ask": "How many strings does a violin have?",
-          "say": ["Four", "Five", "Six", "Three"],
-          "why": "G, D, A and E, from low to high."
-        },
-        {
-          "ask": "What does the conductor do?",
-          "say": ["Marks the beat and the character for everybody", "Plays the hardest part", "Writes the music", "Turns the pages"],
-          "why": "With the hands and the eyes, and without making a sound."
-        },
-        {
-          "ask": "How does the sound of a piano begin?",
-          "say": ["A hammer strikes a string", "The air makes a reed vibrate", "A small claw plucks a string", "The air goes through a pipe"],
-          "why": "The one that plucks its strings is the harpsichord."
-        },
-        {
-          "ask": "How many play in a quartet?",
-          "say": ["Four", "Three", "Five", "Eight"],
-          "why": "Duo, trio, quartet, quintet: two, three, four and five."
-        },
-        {
-          "ask": "Which is the highest voice of a choir?",
-          "say": ["Soprano", "Alto", "Tenor", "Bass"],
-          "why": "From high to low: soprano, alto, tenor and bass."
-        },
-        {
-          "ask": "What is a concerto?",
-          "say": ["A work for a soloist with an orchestra", "A song for a choir", "A dance in three beats", "A work for a single instrument"],
-          "why": "The soloist and the orchestra talk to each other, usually in three movements."
-        },
-        {
-          "ask": "Which one has a slide instead of keys or valves?",
-          "say": ["The trombone", "The trumpet", "The clarinet", "The flute"],
-          "why": "It changes the length of its tube by moving the arm."
-        }
-      ]
-    },
-    {
-      "id": "recorder-and-its-music",
-      "title": "The recorder and its music",
-      "says": "Where it comes from, and what it was played for",
-      "level": 3,
-      "questions": [
-        {
-          "ask": "When was the recorder most important?",
-          "say": ["In the Renaissance and the Baroque", "In the time of the Romans", "In the nineteenth century", "Only since there are schools"],
-          "why": "It was played in palaces, in theatres and in the street."
-        },
-        {
-          "ask": "What is a group of recorders of several sizes called?",
-          "say": ["Consort", "Orchestra", "Choir", "Band"],
-          "why": "Each size plays a voice, as in a choir."
-        },
-        {
-          "ask": "Which instrument took its place in the orchestra?",
-          "say": ["The transverse flute", "The trumpet", "The clarinet", "The harp"],
-          "why": "It could play louder and softer, and orchestras were growing."
-        },
-        {
-          "ask": "Which king had more than seventy recorders?",
-          "say": ["Henry VIII, of England", "Alfonso X, of Castile", "Louis XVI, of France", "Philip V, of Spain"],
-          "why": "They were counted when he died, in 1547."
-        },
-        {
-          "ask": "Who brought the recorder back in the twentieth century?",
-          "say": ["Arnold Dolmetsch", "Theobald Boehm", "Adolphe Sax", "Louis Braille"],
-          "why": "He built them again as the old ones, and his whole family played."
-        },
-        {
-          "ask": "Who wrote concertos for a small recorder, the “flautino”?",
-          "say": ["Antonio Vivaldi", "Ludwig van Beethoven", "Frédéric Chopin", "Giuseppe Verdi"],
-          "why": "They are among the most difficult that there are for it."
-        },
-        {
-          "ask": "What is a canon?",
-          "say": ["One begins, and the others follow with the same tune", "A tune that is played backwards", "A dance of soldiers", "A song without words"],
-          "why": "Frère Jacques is the best known one."
-        },
-        {
-          "ask": "What was a pavane?",
-          "say": ["A slow dance, with steps as of a procession", "A very fast dance with leaps", "A lullaby", "A song of sailors"],
-          "why": "After it usually came a quick one: the galliard."
-        },
-        {
-          "ask": "What is a minuet?",
-          "say": ["A dance in three beats", "A march in two beats", "A prayer", "A race of notes for one player"],
-          "why": "It was danced at court with small steps."
-        },
-        {
-          "ask": "What did a troubadour do?",
-          "say": ["Made poems and sang them", "Built recorders", "Conducted orchestras", "Copied books in a monastery"],
-          "why": "In the Middle Ages, eight or nine hundred years ago."
         }
       ]
     }
