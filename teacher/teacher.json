@@ -5367,6 +5367,21 @@
           }
         },
         {
+          "says": "Now A, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A4"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Two questions, and then A once more.",
           "recap": [
@@ -5555,6 +5570,22 @@
               "do": "Whisper them first, without the recorder: “doo-doo-doo-doo”. If the tongue can say them, it can play them. And slower."
             }
           ]
+        },
+        {
+          "says": "Practice for as long as you need: G comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G4"
+            ]
+          }
         },
         {
           "part": "What you take with you",
@@ -7337,6 +7368,23 @@
           }
         },
         {
+          "says": "Let us see whether C comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions, and then the cuckoo once more, from memory.",
           "recap": [
@@ -8277,6 +8325,24 @@
             "meter": [
               2,
               4
+            ]
+          }
+        },
+        {
+          "says": "D again, coming from other notes. Feel the holes under your fingers before you blow, and blow gently: the bar waits for you.",
+          "practise": {
+            "notes": [
+              "C5",
+              "G4",
+              "A4",
+              "B4",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "D5"
             ]
           }
         },
@@ -10219,6 +10285,24 @@
           }
         },
         {
+          "says": "Finding E once is easy: what counts is finding it from any other note. Here are bars made for that. If it squeaks, look at which finger has moved.",
+          "practise": {
+            "notes": [
+              "C5",
+              "E4",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "E4"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions, and then E once more, with its fingers and without them.",
           "recap": [
@@ -10429,6 +10513,24 @@
             "meter": [
               4,
               4
+            ]
+          }
+        },
+        {
+          "says": "Now D, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "G4",
+              "D4",
+              "E4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "D4"
             ]
           }
         },
@@ -11187,6 +11289,26 @@
           }
         },
         {
+          "says": "Practice for as long as you need: F comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F4"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Two questions, and F again. In the next lesson it meets its neighbours, one by one.",
           "recap": [
@@ -11837,6 +11959,26 @@
               79
             ],
             "hidden": true
+          }
+        },
+        {
+          "says": "Let us see whether F sharp comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "G4",
+              "D4",
+              "E4",
+              "F#4",
+              "A4",
+              "B4",
+              "C5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#4"
+            ]
           }
         },
         {
@@ -12649,6 +12791,26 @@
             "meter": [
               4,
               4
+            ]
+          }
+        },
+        {
+          "says": "B flat again, coming from other notes. Feel the holes under your fingers before you blow, and blow gently: the bar waits for you.",
+          "practise": {
+            "notes": [
+              "F4",
+              "E4",
+              "G4",
+              "A4",
+              "Bb4",
+              "C5",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb4"
             ]
           }
         },
@@ -13828,6 +13990,25 @@
             "meter": [
               4,
               4
+            ]
+          }
+        },
+        {
+          "says": "Finding C once is easy: what counts is finding it from any other note. Here are bars made for that. If it squeaks, look at which finger has moved.",
+          "practise": {
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C4"
             ]
           }
         },
@@ -16125,6 +16306,25 @@
           }
         },
         {
+          "says": "Now E, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C5",
+              "G4",
+              "A4",
+              "B4",
+              "D5",
+              "E5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "E5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions, and then the new note, with its fingers and without them.",
           "recap": [
@@ -17275,6 +17475,24 @@
           }
         },
         {
+          "says": "Practice for as long as you need: G comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "B4",
+              "D5",
+              "E5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Two questions.",
           "recap": [
@@ -17718,6 +17936,26 @@
           }
         },
         {
+          "says": "Let us see whether F comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "A4",
+              "B4",
+              "D5",
+              "E5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Two questions.",
           "recap": [
@@ -17967,6 +18205,26 @@
             "meter": [
               2,
               4
+            ]
+          }
+        },
+        {
+          "says": "F sharp again, coming from other notes. Feel the holes under your fingers before you blow, and blow gently: the bar waits for you.",
+          "practise": {
+            "notes": [
+              "G5",
+              "A4",
+              "B4",
+              "C5",
+              "D5",
+              "E5",
+              "F#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#5"
             ]
           }
         },
@@ -19950,6 +20208,26 @@
             "meter": [
               4,
               4
+            ]
+          }
+        },
+        {
+          "says": "Finding C sharp once is easy: what counts is finding it from any other note. Here are bars made for that. If it squeaks, look at which finger has moved.",
+          "practise": {
+            "notes": [
+              "D5",
+              "G4",
+              "A4",
+              "B4",
+              "C#5",
+              "E5",
+              "F#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C#5"
             ]
           }
         },
@@ -25366,6 +25644,26 @@
           }
         },
         {
+          "says": "Now E flat, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "A4",
+              "C5",
+              "D5",
+              "Eb5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Eb5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions.",
           "recap": [
@@ -25665,6 +25963,26 @@
               "do": "Then your recorder was made without low E flat, and it is nobody's fault. Where it comes, play that bar an octave higher, with the high one, which all recorders have."
             }
           ]
+        },
+        {
+          "says": "Practice for as long as you need: E flat comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "C4",
+              "D4",
+              "Eb4",
+              "F4",
+              "G4",
+              "A4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Eb4"
+            ]
+          }
         },
         {
           "part": "What you take with you",
@@ -27383,6 +27701,25 @@
           }
         },
         {
+          "says": "Let us see whether A comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "D5",
+              "E5",
+              "F5",
+              "G5",
+              "A5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A5"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions, and then the new note, with its fingers and without them.",
           "recap": [
@@ -27852,6 +28189,26 @@
               4
             ],
             "exact": true
+          }
+        },
+        {
+          "says": "G sharp again, coming from other notes. Feel the holes under your fingers before you blow, and blow gently: the bar waits for you.",
+          "practise": {
+            "notes": [
+              "A5",
+              "B4",
+              "C5",
+              "D5",
+              "E5",
+              "F5",
+              "G#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#5"
+            ]
           }
         },
         {
@@ -28412,6 +28769,26 @@
           }
         },
         {
+          "says": "Finding G sharp once is easy: what counts is finding it from any other note. Here are bars made for that. If it squeaks, look at which finger has moved.",
+          "practise": {
+            "notes": [
+              "A4",
+              "D4",
+              "E4",
+              "F4",
+              "G#4",
+              "B4",
+              "C5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#4"
+            ]
+          }
+        },
+        {
           "part": "What you take with you",
           "says": "Three questions, and then the note alone.",
           "recap": [
@@ -28791,6 +29168,26 @@
             "meter": [
               3,
               4
+            ]
+          }
+        },
+        {
+          "says": "Now C sharp, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "D4",
+              "C#4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "Bb4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C#4"
             ]
           }
         },
@@ -36632,6 +37029,28 @@
               "do": "It is not the height: you are squeezing. Stop, let your arms hang, and look at your right thumb: it goes behind, and only holds. If something hurts, that is all for today; if it comes back another day, tell an adult."
             }
           ]
+        },
+        {
+          "says": "Now B flat, B and C, mixed with notes that you know, until they come out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C6",
+              "E5",
+              "F5",
+              "G5",
+              "A5",
+              "Bb5",
+              "B5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb5",
+              "B5",
+              "C6"
+            ]
+          }
         },
         {
           "part": "What you take with you",
