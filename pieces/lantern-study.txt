@@ -1,0 +1,14 @@
+title: The lantern
+title.es: El farol
+subtitle: Study: D minor and A minor, with their leading notes
+subtitle.es: Estudio: Re menor y La menor, con sus sensibles
+composer: Tutti Academy
+collection: Studies
+about: Somebody goes down a dark street with a lantern in the hand. The lantern is C sharp, and in the middle, G sharp: each time one of them sounds, one sees the door of home. In bar 18 it goes from B flat to C sharp in one wide step.
+about.es: Alguien baja por una calle oscura con un farol en la mano. El farol es el Do sostenido y, en medio, el Sol sostenido: cada vez que suena uno de los dos, se ve la puerta de casa. En el compás 18 va del Si bemol al Do sostenido, de una zancada.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

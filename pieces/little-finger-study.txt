@@ -1,0 +1,14 @@
+title: The last step
+title.es: El último peldaño
+subtitle: Study for low C
+subtitle.es: Estudio para el Do grave
+composer: Tutti Academy
+collection: Studies
+about: Only for whoever reaches low C without stretching. The little finger arrives from farther each time: first by steps, then from E, and at last from G, with three other fingers.
+about.es: Solo para quien llega al Do grave sin estirarse. El meñique llega cada vez desde más lejos: primero por peldaños, luego desde el Mi, y al final desde el Sol, con otros tres dedos.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

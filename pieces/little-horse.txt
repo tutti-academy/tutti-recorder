@@ -1,0 +1,14 @@
+title: The little horse in the square
+title.es: El caballito de la plaza
+subtitle: Quick touches of the tongue, with a second recorder
+subtitle.es: Toques rápidos de lengua, con una segunda flauta dulce
+composer: Tutti Academy
+collection: Duets
+about: A little horse goes round the square, stops to look, and goes round again. Its hooves are the tip of your tongue: light, and all alike. The other recorder walks beside it.
+about.es: Un caballito da la vuelta a la plaza, se para a mirar y da otra vuelta. Los cascos son la punta de tu lengua: ligeros, y todos iguales. La otra flauta camina a su lado.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

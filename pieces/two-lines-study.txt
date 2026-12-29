@@ -1,0 +1,14 @@
+title: Two lines
+title.es: Dos líneas
+subtitle: Study for two: every phrase ends in a unison, a fifth or an octave
+subtitle.es: Estudio para dos: cada frase acaba en un unísono, una quinta o una octava
+composer: Tutti Academy
+collection: Duets
+about: Two lines that walk apart, and at the end of each phrase they stand still together: on the same note, a fifth apart or an octave apart. Those are the long notes to be listened to. The other recorder also plays with you from the app.
+about.es: Dos líneas que pasean cada una por su lado, y al final de cada frase se quedan quietas a la vez: en la misma nota, a una quinta o a una octava. Esas son las notas largas que hay que escuchar. La otra flauta también la toca la aplicación contigo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

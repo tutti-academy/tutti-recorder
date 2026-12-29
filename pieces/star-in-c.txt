@@ -1,0 +1,14 @@
+title: The star, from low C
+title.es: La estrellita, desde el Do grave
+subtitle: A tune that begins on low C, for two recorders
+subtitle.es: Una melodía que empieza en el Do grave, para dos flautas dulces
+composer: Traditional, French
+collection: Duets
+about: You have known it by ear since you were small. Here it begins and ends with every hole closed, and the leap of the first bar opens four of them at once. It needs low C: whoever does not reach it yet leaves it for next year.
+about.es: La sabes de oído desde que eras pequeño. Aquí empieza y acaba con todos los agujeros tapados, y el salto del primer compás abre cuatro de golpe. Necesita el Do grave: quien aún no llega la deja para el año que viene.
+rights: Traditional French tune of the eighteenth century, in the public domain. The second voice was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

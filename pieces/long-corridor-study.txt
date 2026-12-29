@@ -1,0 +1,14 @@
+title: The long corridor
+title.es: El pasillo largo
+subtitle: Study: a phrase, and its echo in tune
+subtitle.es: Estudio: una frase, y su eco afinado
+composer: Tutti Academy
+collection: Studies
+about: You speak at one end, and somebody answers from the other. The answer is softer because it is lighter and has a little less air, and it is exactly as high and as fast as the question. At the end the two voices meet at the same door.
+about.es: Hablas en una punta, y alguien contesta desde la otra. La respuesta es más suave porque es más ligera y lleva un poco menos de aire, y es exactamente igual de alta y de rápida que la pregunta. Al final, las dos voces se encuentran en la misma puerta.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: The whole house
+title.es: Toda la casa
+subtitle: Study on one octave, from low D to high D
+subtitle.es: Estudio sobre una octava, del Re grave al Re agudo
+composer: Tutti Academy
+collection: Studies
+about: From the cellar to the roof there are eight steps, and on the way the tune goes from one hand to the other. Nobody listening should notice in which step it happens.
+about.es: Del sótano al tejado hay ocho peldaños, y por el camino la melodía pasa de una mano a la otra. Quien escucha no debería notar en qué peldaño ocurre.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

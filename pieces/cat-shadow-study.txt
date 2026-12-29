@@ -1,0 +1,14 @@
+title: The cat’s shadow
+title.es: La sombra del gato
+subtitle: Study: G minor, with E flat high and low
+subtitle.es: Estudio: Sol menor, con el Mi bemol agudo y el grave
+composer: Tutti Academy
+collection: Studies
+about: A cat walks along the wall, and in the middle its shadow goes by below. High E flat leans on D, and so does the low one, nearly always in one slur. If your recorder has a single hole for the ring finger, play bars 9 and 11 an octave higher: the tune holds.
+about.es: Un gato pasea por la tapia, y en medio pasa su sombra por debajo. El Mi bemol agudo se apoya en el Re, y el grave también, casi siempre en una ligadura. Si tu flauta tiene un solo agujero para el anular, toca los compases 9 y 11 una octava más arriba: la melodía aguanta.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

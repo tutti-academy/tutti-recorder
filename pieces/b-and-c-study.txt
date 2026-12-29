@@ -1,0 +1,14 @@
+title: The revolving door
+title.es: La puerta giratoria
+subtitle: Study for the change from B to C
+subtitle.es: Estudio para el cambio de Si a Do
+composer: Tutti Academy
+collection: Studies
+about: In a revolving door one goes in as another comes out. That is what your index and middle fingers do between B and C. The study begins so slowly that there is time to listen to the change, and little by little it turns.
+about.es: En una puerta giratoria uno entra mientras otro sale. Eso hacen el índice y el corazón entre el Si y el Do. El estudio empieza tan despacio que da tiempo a escuchar el cambio, y poco a poco va girando.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 60
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

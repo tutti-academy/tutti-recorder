@@ -1,0 +1,14 @@
+title: The post rider
+title.es: El correo a caballo
+subtitle: Study: dotted quavers, and sixteen bars to learn by heart
+subtitle.es: Estudio: corcheas con puntillo, y dieciséis compases para aprender de memoria
+composer: Tutti Academy
+collection: Studies
+about: Four lines of four bars. The first, the second and the last begin alike, and the third one is different: once that has been seen, half of the work of learning it by heart is done. The quick note after each dot is as light as a hoof that hardly touches.
+about.es: Cuatro líneas de cuatro compases. La primera, la segunda y la última empiezan igual, y la tercera es distinta: visto eso, ya está hecha la mitad del trabajo de aprenderla de memoria. La nota rápida de detrás de cada puntillo es ligera como un casco que apenas roza.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

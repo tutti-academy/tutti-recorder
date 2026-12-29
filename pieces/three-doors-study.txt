@@ -1,0 +1,14 @@
+title: Three doors
+title.es: Tres puertas
+subtitle: Study: three closes with their trill, in G, in F and in D minor
+subtitle.es: Estudio: tres finales con su trino, en Sol, en Fa y en Re menor
+composer: Tutti Academy
+collection: Studies
+about: Three short phrases, and each one ends by closing a door. The trill is the hand on the handle: it is on the last long note but one. The first door is in G, the second in F, and the last one, darker, in D minor.
+about.es: Tres frases cortas, y cada una acaba cerrando una puerta. El trino es la mano en el picaporte: está en la penúltima nota. La primera puerta está en Sol; la segunda, en Fa; y la última, más oscura, en Re menor.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: The little goat
+title.es: La cabrita
+subtitle: Study: two slurred and two short
+subtitle.es: Estudio: dos ligadas y dos cortas
+composer: Tutti Academy
+collection: Studies
+about: Two notes that slide and two that jump: that is how a little goat goes down a hill. In the middle it stops to look, and there the slur moves to the second note.
+about.es: Dos notas que se deslizan y dos que saltan: así baja una cabrita por la ladera. En medio se para a mirar, y ahí la ligadura se va a la segunda nota.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

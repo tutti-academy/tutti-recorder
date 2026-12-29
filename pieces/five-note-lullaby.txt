@@ -1,0 +1,14 @@
+title: Lullaby on five notes
+title.es: Nana de cinco notas
+subtitle: Long slurs, with a second recorder
+subtitle.es: Ligaduras largas, con una segunda flauta dulce
+composer: Tutti Academy
+collection: Duets
+about: Somebody is falling asleep, so the tongue hardly wakes the notes: once in each bar, and very softly. The other recorder rocks the cradle.
+about.es: Alguien se está durmiendo, así que la lengua apenas despierta las notas: una vez en cada compás, y muy blanda. La otra flauta mece la cuna.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: One tune said in four ways
+title.es: Una melodía dicha de cuatro maneras
+subtitle: Study: tongued, by twos, three and one, one and three
+subtitle.es: Estudio: picado, de dos en dos, tres y una, una y tres
+composer: Tutti Academy
+collection: Studies
+about: Four bars, four times. The fingers do the same each time; only the tongue changes. At the end the tune says goodbye with short notes.
+about.es: Cuatro compases, cuatro veces. Los dedos hacen siempre lo mismo; solo cambia la lengua. Al final, la melodía se despide con notas cortas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

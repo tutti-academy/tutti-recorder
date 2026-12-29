@@ -1,0 +1,14 @@
+title: The woodpecker
+title.es: El pájaro carpintero
+subtitle: Study of the tongue: long notes and short notes
+subtitle.es: Estudio de lengua: notas largas y notas cortas
+composer: Tutti Academy
+collection: Studies
+about: The same tune twice: first with whole notes that touch one another, and then with short ones, that are half sound and half silence. In the last part they take turns.
+about.es: La misma melodía dos veces: primero con notas enteras, que se tocan unas a otras, y luego con notas cortas, mitad sonido y mitad silencio. En la última parte se turnan.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

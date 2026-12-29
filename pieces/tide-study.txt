@@ -1,0 +1,14 @@
+title: The tide
+title.es: La marea
+subtitle: Study: notes that swell and fade without moving from their place
+subtitle.es: Estudio: notas que crecen y se apagan sin moverse de su sitio
+composer: Tutti Academy
+collection: Studies
+about: It comes in and goes out. Each phrase grows as far as its highest note and lets go. In the middle, from bar 9, it is one single note that swells: loud is only a little more than before, and its place is always the same.
+about.es: Sube y baja. Cada frase crece hasta su nota más alta y luego se suelta. En medio, desde el compás 9, es una sola nota la que crece: el fuerte es solo un poco más que antes, y su sitio, siempre el mismo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

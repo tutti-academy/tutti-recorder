@@ -1,0 +1,14 @@
+title: The parade
+title.es: El desfile
+subtitle: Study for the five notes of D, with F sharp
+subtitle.es: Estudio para las cinco notas de Re, con Fa sostenido
+composer: Tutti Academy
+collection: Studies
+about: A small band goes by under the window: two drums, one trumpet and a very serious boy with the cymbals. In the middle they turn the corner, and the tune becomes gentle, two notes on each touch of the tongue.
+about.es: Una banda pequeña pasa bajo la ventana: dos tambores, una trompeta y un niño muy serio con los platillos. En medio doblan la esquina, y la melodía se vuelve suave, dos notas en cada toque de lengua.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

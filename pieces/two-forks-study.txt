@@ -1,0 +1,14 @@
+title: The two forks
+title.es: Las dos horquillas
+subtitle: Study: F major, with F, E and B flat
+subtitle.es: Estudio: Fa mayor, con Fa, Mi y Si bemol
+composer: Tutti Academy
+collection: Studies
+about: First in crotchets, two by two, so that each fork has time to close; then the same in quavers. High F comes once, in bar 9, and from there everything goes down home.
+about.es: Primero en negras, de dos en dos, para que cada horquilla tenga tiempo de cerrarse; luego lo mismo en corcheas. El Fa agudo sale una vez, en el compás 9, y desde ahí todo baja a casa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 69
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

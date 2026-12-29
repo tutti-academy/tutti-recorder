@@ -1,0 +1,14 @@
+title: The suitcase
+title.es: La maleta
+subtitle: Study with everything of the year
+subtitle.es: Estudio con todo lo del curso
+composer: Tutti Academy
+collection: Studies
+about: The year is over and one packs: a dotted note, a pair of slurs, some short notes, both hands, and F sharp folded on top. It all fits, if nobody hurries.
+about.es: Se acaba el curso y se hace la maleta: una nota con puntillo, unas ligaduras, unas notas cortas, las dos manos, y el Fa sostenido doblado encima. Cabe todo, si nadie tiene prisa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

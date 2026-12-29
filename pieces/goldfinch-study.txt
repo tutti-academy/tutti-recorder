@@ -1,0 +1,14 @@
+title: The goldfinch
+title.es: El jilguero
+subtitle: Study: short mordents, trills and one leaning note
+subtitle.es: Estudio: mordentes cortos, trinos y una nota que se apoya
+composer: Tutti Academy
+collection: Studies
+about: It hops from branch to branch and shakes its head before each phrase: that shake is the mordent. The trills are only at the closes, on A, and in the middle there is one note that leans, C over B. Learn it plain first, without a single ornament.
+about.es: Salta de rama en rama y sacude la cabeza antes de cada frase: esa sacudida es el mordente. Los trinos están solo en los finales, en el La, y en medio hay una nota que se apoya, un Do sobre un Si. Apréndela primero lisa, sin un solo adorno.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

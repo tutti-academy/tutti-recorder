@@ -1,0 +1,14 @@
+title: The last curtain
+title.es: El último telón
+subtitle: Study: a little of all that you know, for the end of the course
+subtitle.es: Estudio: un poco de todo lo que sabes, para el final del curso
+composer: Tutti Academy
+collection: Studies
+about: It opens like a curtain, by the chord, up to high G. In the middle somebody crosses the stage on tiptoe, by the smallest steps there are; then two short runs, an echo, and the beginning again. The last trill is the bow.
+about.es: Se abre como un telón, por el acorde, hasta el Sol agudo. En medio alguien cruza el escenario de puntillas, por los pasos más pequeños que hay; luego, dos carrerillas, un eco, y otra vez el principio. El último trino es la reverencia.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 80
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Rain on one note
+title.es: Lluvia de una nota
+subtitle: B alone, with a second recorder
+subtitle.es: Solo el Si, con una segunda flauta dulce
+composer: Tutti Academy
+collection: Duets
+about: Drops that fall one after another on the same tile, without hurry: the tongue makes each one, and the air goes on below. The other recorder walks about in the rain.
+about.es: Gotas que caen una tras otra en la misma teja, sin prisa: cada una la hace la lengua, y el aire sigue por debajo. La otra flauta pasea bajo la lluvia.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 69
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

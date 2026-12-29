@@ -1,0 +1,14 @@
+title: The well
+title.es: El pozo
+subtitle: Study for F and its neighbours
+subtitle.es: Estudio para el Fa y sus vecinas
+composer: Tutti Academy
+collection: Studies
+about: A bucket goes down a well, touches the water and comes up. F is half way: one reaches it from above, from G and from A, and also from below, from E.
+about.es: Un cubo baja al pozo, toca el agua y sube. El Fa está a medio camino: se llega desde arriba, del Sol y del La, y también desde abajo, del Mi.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

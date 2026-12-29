@@ -1,0 +1,14 @@
+title: Two by two
+title.es: De dos en dos
+subtitle: Study of the slur, from G to D
+subtitle.es: Estudio de la ligadura, de Sol a Re
+composer: Tutti Academy
+collection: Studies
+about: Every slur joins two notes: the tongue says the first one, and a finger says the second. It begins with fingers that come down, which is easy, and goes on with fingers that lift.
+about.es: Cada ligadura une dos notas: la primera la dice la lengua, y la segunda, un dedo. Empieza con dedos que bajan, que es lo fácil, y sigue con dedos que se levantan.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

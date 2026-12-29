@@ -1,0 +1,14 @@
+title: Two bells
+title.es: Dos campanas
+subtitle: Study: from low E to high E with the thumb alone
+subtitle.es: Estudio: del Mi grave al agudo solo con el pulgar
+composer: Tutti Academy
+collection: Studies
+about: Two bells in the same tower, and both are called E. In three places the low one rings, and the thumb turns it into the high one without the tongue. Between them there is time to breathe and to get the crack ready.
+about.es: Dos campanas en la misma torre, y las dos se llaman Mi. En tres sitios suena la grave, y el pulgar la convierte en la aguda sin ayuda de la lengua. Entre una y otra hay tiempo de respirar y de preparar la rendija.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

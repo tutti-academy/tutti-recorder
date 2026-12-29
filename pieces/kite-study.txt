@@ -1,0 +1,14 @@
+title: The kite
+title.es: La cometa
+subtitle: Study: A major, in thirds
+subtitle.es: Estudio: La mayor, por terceras
+composer: Tutti Academy
+collection: Studies
+about: It goes up by thirds, one step back and two forward, as a kite does when you pull the string. In the middle it is already high and only floats. Three sharps, and not one of them is ever left out.
+about.es: Sube por terceras, un paso atrás y dos adelante, como una cometa cuando le das hilo. En medio ya está arriba, y solo flota. Tres sostenidos, y ninguno falta nunca.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

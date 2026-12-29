@@ -1,0 +1,14 @@
+title: The low half
+title.es: La mitad de abajo
+subtitle: Study: low notes, slurs of two, and dots
+subtitle.es: Estudio: notas graves, ligaduras de dos y puntillos
+composer: Tutti Academy
+collection: Studies
+about: It walks about in the low half of the recorder, down to the last note of all, low C. Every note wants the same voice, slow and warm. Who does not reach low C yet plays high C in its place.
+about.es: Se pasea por la mitad grave de la flauta, hasta la última nota de todas, el Do grave. Todas quieren la misma voz, lenta y templada. Quien todavía no llegue al Do grave, que toque en su lugar el agudo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

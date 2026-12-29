@@ -15,11 +15,11 @@ He is made for school: the soprano recorder that nearly everybody has had in the
 
 ## What is in it
 
-- **Nineteen units**, from B, A and G to a small concert, with about a hundred and fifty pieces: songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes by Mozart, Verdi or Beethoven that everybody plays at secondary school. From the first day there is also something to play with somebody else.
-- **Forty-seven lessons of about five minutes, where one does things**: touch the holes of the drawing, blow until a boat arrives, tap a rhythm, put a note on the staff, find out by ear, put things in order, check oneself in a mirror. They are made for a child alone with a tablet: one or two short sentences on each page, which the app reads aloud, and music at the end.
+- **Thirty-two units in three years**, from B, A and G to a concert with ornaments, with songs from Spain, Latin America and the rest of the world, carols, old dances, and the tunes that everybody plays at secondary school; and, for whoever goes on, the variations of Van Eyck and the first suites of Boismortier. From the first day there is also something to play with somebody else.
+- **A hundred and ninety-two lessons, where one does things**: touch the holes of the drawing, tap a rhythm, find the wrong bar, compare two ways of playing the same phrase, check oneself in a mirror, write a tune of one’s own. Each unit has its classes, its practice, something for home, and exercises for every day; each year ends with an exam that is played.
 - **From the very beginning**: the first eleven lessons go from the case to a whole song with B, A and G. What it is made of, soft air and “too”, the left hand above, the first note, how to dry it, where the hands and the shoulders go, and the detective who looks for the finger that leaks.
 - **A lesson for each new note**, and others for what is hard between two notes: B and C, which change places; the leap to D; both hands at once; the crack of the thumb.
-- **Lessons about music**: long and short, the staff, the dot, three in a bar, where to breathe, what to do with a hard bar, rounds, a steady beat, playing for somebody.
+- **What the signs of a score mean** is not explained here: that is the course of reading and theory of the academy, which goes side by side with this one, year by year. Each unit says which topics it rests on.
 - **By ear**: he plays and you give it back, or he asks and you answer.
 - One piece of advice for each song.
 

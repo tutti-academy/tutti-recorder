@@ -1,0 +1,14 @@
+title: One tune, three coats
+title.es: Una melodía, tres trajes
+subtitle: Study: march, dance and lullaby
+subtitle.es: Estudio: marcha, danza y nana
+composer: Tutti Academy
+collection: Studies
+about: The same eight bars, three times. First they march, with the weak notes cut short; then they dance, all light; and at the end they rock somebody to sleep, slurred by twos. The air is the same all the way.
+about.es: Los mismos ocho compases, tres veces. Primero desfilan, con las notas débiles cortas; luego bailan, todas ligeras; y al final duermen a alguien, ligadas de dos en dos. El aire es el mismo de principio a fin.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

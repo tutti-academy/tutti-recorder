@@ -1,0 +1,14 @@
+title: The ferry on one note
+title.es: El transbordador de una nota
+subtitle: B alone, with a second recorder
+subtitle.es: Solo el Si, con una segunda flauta dulce
+composer: Tutti Academy
+collection: Duets
+about: Your recorder has only one note, B, and it is the ferry: it crosses and it waits. While you are silent, the other recorder takes the tune to the far side, and comes back for you.
+about.es: Tu flauta tiene una sola nota, el Si, y es el transbordador: cruza y espera. Mientras callas, la otra flauta lleva la melodía a la otra orilla, y vuelve a buscarte.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

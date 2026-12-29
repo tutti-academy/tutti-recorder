@@ -1,0 +1,14 @@
+title: Round in D
+title.es: Canon en Re
+subtitle: For two recorders: one goes behind the other
+subtitle.es: Para dos flautas dulces: una va detrás de la otra
+composer: Tutti Academy
+collection: Duets
+about: The second player begins when the first one reaches bar 5, and plays the very same. From there on, while one is above with C sharp, the other walks below, and the two fit together.
+about.es: La segunda flauta empieza cuando la primera llega al compás 5, y toca exactamente lo mismo. Desde ahí, mientras una está arriba con el Do sostenido, la otra pasea por debajo, y las dos encajan.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

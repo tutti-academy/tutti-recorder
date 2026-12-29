@@ -1,0 +1,14 @@
+title: The old boat
+title.es: La barca vieja
+subtitle: A slow tune down to low D, for two recorders
+subtitle.es: Una melodía lenta hasta el Re grave, para dos flautas dulces
+composer: Tutti Academy
+collection: Duets
+about: An old boat goes out with the tide and comes back with it, and nobody rows. It has five notes, and it always comes to rest on low D. The other recorder is the water.
+about.es: Una barca vieja sale con la marea y vuelve con ella, y nadie rema. Tiene cinco notas, y siempre va a descansar en el Re grave. La otra flauta es el agua.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

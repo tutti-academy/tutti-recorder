@@ -1,0 +1,14 @@
+title: The lift
+title.es: El ascensor
+subtitle: From G to C by steps, with a second recorder
+subtitle.es: De Sol a Do por peldaños, con una segunda flauta dulce
+composer: Tutti Academy
+collection: Duets
+about: A lift with four floors: G, A, B and C. It goes up, looks out at the top and comes down again. The doors open and close without a noise, and so do your fingers between B and C.
+about.es: Un ascensor con cuatro pisos: Sol, La, Si y Do. Sube, se asoma arriba y vuelve a bajar. Las puertas se abren y se cierran sin ruido, y así van tus dedos entre el Si y el Do.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

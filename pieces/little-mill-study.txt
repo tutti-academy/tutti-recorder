@@ -1,0 +1,14 @@
+title: The little mill
+title.es: El molinillo
+subtitle: Study: semiquavers, first on one note and then walking
+subtitle.es: Estudio: semicorcheas, primero en una nota y luego andando
+composer: Tutti Academy
+collection: Studies
+about: The wheel turns by four, always the same, and the water that pushes it never stops. At the beginning only the tongue works; in the middle the fingers get in; and in bar 22 a drop jumps up to high G.
+about.es: La rueda gira de cuatro en cuatro, siempre igual, y el agua que la empuja no se para nunca. Al principio trabaja solo la lengua; en medio se meten los dedos; y en el compás 22 una gota salta al Sol agudo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

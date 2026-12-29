@@ -1,0 +1,14 @@
+title: Untying the knot
+title.es: Deshacer el nudo
+subtitle: Study for B flat
+subtitle.es: Estudio para el Si bemol
+composer: Tutti Academy
+collection: Studies
+about: A knot is undone slowly and by looking at it, never by pulling. First you come to B flat from C, which is the kinder way; then from A; and in the end it is only one more note of the tune.
+about.es: Un nudo se deshace despacio y mirándolo, nunca tirando. Primero llegas al Si bemol desde el Do, que es el camino amable; luego, desde el La; y al final es una nota más de la melodía.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

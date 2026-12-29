@@ -1,0 +1,14 @@
+title: Always the same bass
+title.es: Siempre el mismo bajo
+subtitle: Seven ways of walking over four bars
+subtitle.es: Siete maneras de andar sobre cuatro compases
+composer: Tutti Academy
+collection: Duets
+about: The second recorder plays the same four bars eight times. The first one listens once, and then walks over them: with one note in each bar, with two, with four, with eight. When you know the way, turn the page over and invent your own: the bass will not notice.
+about.es: La segunda flauta toca los mismos cuatro compases ocho veces. La primera escucha una vez, y luego anda por encima: con una nota en cada compás, con dos, con cuatro, con ocho. Cuando te sepas el camino, vuelve la hoja e invéntate el tuyo: el bajo ni se entera.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

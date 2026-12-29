@@ -1,0 +1,14 @@
+title: The tightrope walker
+title.es: El funambulista
+subtitle: Study: every step there is, and three half holes
+subtitle.es: Estudio: todos los pasos que hay, y tres medios agujeros
+composer: Tutti Academy
+collection: Studies
+about: The rope is thin and each step is the smallest there is. G sharp, E flat and low C sharp are the places where the rope sways: go over them calmly, and with the same air. Nobody runs on a rope.
+about.es: La cuerda es fina, y cada paso es el más pequeño que existe. El Sol sostenido, el Mi bemol y el Do sostenido grave son los sitios donde la cuerda se mueve: pásalos con calma, y con el mismo aire. Nadie corre por una cuerda.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

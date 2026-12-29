@@ -1,0 +1,14 @@
+title: The stairs to the cellar
+title.es: La escalera del sótano
+subtitle: Study for low E and low D
+subtitle.es: Estudio para el Mi y el Re graves
+composer: Tutti Academy
+collection: Studies
+about: One goes down a step, listens, and comes up again. The slurs are there so that the air carries you: only the first note of each pair has a tongue. The lowest step comes in bar 5, when you have already been near it twice.
+about.es: Se baja un peldaño, se escucha, y se vuelve a subir. Las ligaduras están para que te lleve el aire: solo la primera de cada pareja lleva lengua. El peldaño más bajo llega en el compás 5, cuando ya has estado cerca dos veces.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

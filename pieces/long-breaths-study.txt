@@ -1,0 +1,14 @@
+title: Four bars in one breath
+title.es: Cuatro compases de un aire
+subtitle: Study of breathing, from G to D
+subtitle.es: Estudio de respiración, de Sol a Re
+composer: Tutti Academy
+collection: Studies
+about: Each phrase is one breath. Some end with a rest, and there is time; others do not, and there the breath is taken from the end of the long note, where the comma is.
+about.es: Cada frase es un aire. Unas acaban en silencio, y hay tiempo; otras no, y ahí el aire se saca del final de la nota larga, donde está la coma.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

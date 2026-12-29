@@ -1,0 +1,14 @@
+title: The weathercock
+title.es: La veleta
+subtitle: Study: high G and high A, slurred and alone
+subtitle.es: Estudio: Sol y La agudos, ligados y sueltos
+composer: Tutti Academy
+collection: Studies
+about: It lives on the highest roof and turns with every wind: up to high A by the chord, and down again by steps. In bar 19 it creaks, A, G sharp, A. At the end low A opens its crack and becomes the high one.
+about.es: Vive en el tejado más alto y gira con cualquier viento: sube al La agudo por el acorde, y baja por peldaños. En el compás 19 chirría, La, Sol sostenido, La. Al final, el La grave abre su rendija y se vuelve agudo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Hot cross buns, for two
+title.es: Hot Cross Buns, a dos
+subtitle: An English street cry on B, A and G
+subtitle.es: Un pregón inglés con Si, La y Sol
+composer: Traditional, English
+collection: Duets
+about: A street cry of the sellers of Easter buns in England, more than two hundred years old. The second time the other recorder goes above you: go on with your own tune, as if you did not hear it.
+about.es: El pregón de los vendedores de bollos de Pascua en Inglaterra, de hace más de doscientos años. La segunda vez la otra flauta va por encima de ti: sigue con tu melodía, como si no la oyeras.
+rights: Traditional English tune, in the public domain. The second voice was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

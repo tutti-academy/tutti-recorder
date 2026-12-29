@@ -1,0 +1,14 @@
+title: The bells of the evening, in canon
+title.es: Las campanas de la tarde, en canon
+subtitle: How lovely is the evening, for two recorders
+subtitle.es: Una canción de la tarde, para dos flautas dulces
+composer: Traditional, German
+collection: Duets
+about: An old German song about an evening when the bells ring. The second recorder plays the same tune, six bars later. While you are the bells, on F, the other one has the song.
+about.es: Una vieja canción alemana sobre una tarde en la que tocan las campanas. La segunda flauta toca la misma melodía, seis compases después. Mientras tú eres las campanas, en el Fa, la canción la lleva la otra.
+rights: Traditional German round, in the public domain. Written out for two recorders for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 112
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

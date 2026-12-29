@@ -1,0 +1,14 @@
+title: Morning in D
+title.es: Mañana en Re
+subtitle: Study: D major with C sharp
+subtitle.es: Estudio: Re mayor, con el Do sostenido
+composer: Tutti Academy
+collection: Studies
+about: A slow waltz that opens the window: up the chord of D and, at the top, D and C sharp joined by a slur. C sharp is never the end of anything: it always looks at the D beside it.
+about.es: Un vals lento que abre la ventana: sube por el acorde de Re y, arriba, el Re y el Do sostenido van unidos por una ligadura. El Do sostenido nunca es el final de nada: siempre mira al Re de al lado.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

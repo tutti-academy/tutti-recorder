@@ -1,0 +1,14 @@
+title: Wooden shoes
+title.es: Zuecos de madera
+subtitle: A little march on three notes, for two recorders
+subtitle.es: Una pequeña marcha con tres notas, para dos flautas dulces
+composer: Tutti Academy
+collection: Duets
+about: Somebody walks down the street in wooden shoes. The notes with a dot are the heels: short, and never harder. In the middle they stop to talk, and there the notes are long.
+about.es: Alguien baja por la calle con zuecos. Las notas con punto son los tacones: cortas, y nunca más fuertes. En medio se para a hablar, y ahí las notas son largas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Up to high G
+title.es: Hasta el Sol agudo
+subtitle: Study: the whole octave of G
+subtitle.es: Estudio: la octava entera de Sol
+composer: Tutti Academy
+collection: Studies
+about: Twice low G opens its crack and becomes high G, and from there it comes down by steps, which is the easy way. Near the end it climbs all the eight steps on foot, on one breath, and that is the hard one.
+about.es: Dos veces el Sol grave abre su rendija y se vuelve agudo, y desde ahí se baja por peldaños, que es el camino fácil. Cerca del final se suben los ocho a pie, en un solo aire, y ese es el difícil.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

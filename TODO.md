@@ -10,7 +10,7 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 - [ ] **Baroque fingerings**: compared with the same makers, and nobody here plays one
 - [ ] **How to know which one you have** (`kinds`): is there a clearer way to tell it to a child?
 - [ ] **The order of the notes** (`course`): F comes before F sharp and B flat. Is that how you do it?
-- [ ] **The lessons** (`lessons`): forty-seven, written after reading how several schools and teachers go about it, and not yet tried with a class. Where does a child of seven get lost? What do you say that is not there? What is too long?
+- [ ] **The lessons** (`lessons`): a hundred and ninety-two, written after reading how several schools and teachers go about it, and not yet tried with a class. Where does a child of seven get lost? What do you say that is not there? What is too long?
 - [ ] **The first eleven lessons**, above all: the head alone first, then B, then A, then G. Do you wait longer before the second note?
 - [ ] **Low D and low C**: a softer tongue (“doo”) for them, and “tee” for high A. Do you teach it so to children?
 - [ ] **The thumb in the high notes**: bent, with the nail on the edge of the hole. Some teachers prefer to roll it. Which one do you teach first?
@@ -23,7 +23,8 @@ Open an [issue](https://github.com/tutti-academy/tutti-recorder/issues) and tell
 
 - [ ] **More questions** in the exams (`exams`): they need no drawing and no music, only asking only what somebody needs to play or to read better, in words that are understood without having seen the lesson (“What is worth asking”, in [the design of the exams](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/design/exams.md)). Nothing about composers, dates or other instruments. What is asked nowhere yet: a joint that is stiff, warming the head before playing, how to tune with the others by pulling the head out a little
 - [ ] More songs with only four notes, B to C: there are three
-- [ ] **Baroque music**: a second part of the course for the Baroque recorder, with easy pieces of Hotteterre, Van Eyck, Telemann… It needs somebody who knows that music
+- [ ] **Baroque music**: the third year begins it, with Van Eyck and Boismortier. A fourth one, with Hotteterre and Telemann, needs somebody who knows that music
+- [ ] To be tried on real recorders: both ways of the high G sharp and the F sharp–G trill on a German one, the D–E trill on cheap ones, the soft A, the low E–F trill on a Baroque one, and whether children can shade a hole with a finger
 - [ ] The alto recorder, which is another instrument with other notes: it would be another teacher
 - [ ] More pieces in two voices, to play with the person at the next desk: there are few rounds and duets
 - [ ] Two and three recorders at once, for a whole class

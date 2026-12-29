@@ -1,0 +1,14 @@
+title: The lacemaker
+title.es: La encajera
+subtitle: Study: the same trill in quavers, in semiquavers, and free
+subtitle.es: Estudio: el mismo trino en corcheas, en semicorcheas y libre
+composer: Tutti Academy
+collection: Studies
+about: Her bobbins go over and under, always the same two threads. First slowly, one can count them; then twice as many in the same time; and at the end the hands go by themselves. The beat never changes, only how many notes there are inside it.
+about.es: Los bolillos pasan por encima y por debajo, siempre los mismos dos hilos. Primero despacio, que se pueden contar; luego, el doble en el mismo tiempo; y al final las manos van solas. El pulso no cambia nunca: cambia cuántas notas caben en él.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 63
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

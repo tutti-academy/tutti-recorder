@@ -1,0 +1,14 @@
+title: Lullaby for a heron
+title.es: Nana para una garza
+subtitle: Low notes in three beats, for two recorders
+subtitle.es: Notas graves en tres por cuatro, para dos flautas dulces
+composer: Tutti Academy
+collection: Duets
+about: A heron sleeps standing on one leg, in cold water, and nothing makes it fall. Your low notes are the leg: still, long and without weight.
+about.es: Una garza duerme de pie, sobre una pata, en el agua fría, y nada la tira. Tus notas graves son la pata: quietas, largas y sin peso.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: The paper boat
+title.es: El barco de papel
+subtitle: A little waltz in F, for two recorders
+subtitle.es: Un pequeño vals en Fa, para dos flautas dulces
+composer: Tutti Academy
+collection: Duets
+about: A boat made with a page of an old newspaper turns round and round in the fountain of the square. The first note of each turn is a little longer than the other two, and that is all the wind it needs.
+about.es: Un barco hecho con una hoja de periódico da vueltas en la fuente de la plaza. La primera nota de cada vuelta es un poco más larga que las otras dos, y no le hace falta más viento.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

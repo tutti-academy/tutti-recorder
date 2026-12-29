@@ -1,0 +1,14 @@
+title: The water wheel
+title.es: La noria
+subtitle: Study: three slurred, two and one, long and short
+subtitle.es: Estudio: tres ligadas, dos y una, larga y corta
+composer: Tutti Academy
+collection: Studies
+about: A wheel that turns with the water of a stream. First each turn is one slur of three; in the middle, long and short, and then two slurred and one that jumps; and at the end the first turn comes back.
+about.es: Una rueda que da vueltas con el agua de un arroyo. Al principio, cada vuelta es una ligadura de tres; en medio, larga y corta, y luego dos ligadas y una que salta; al final vuelve la primera vuelta.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1.5
+colours: #17394a #6fb3a8 #fff1c9

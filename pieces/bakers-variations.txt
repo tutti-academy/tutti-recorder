@@ -1,0 +1,14 @@
+title: The baker’s round
+title.es: La ronda del panadero
+subtitle: A tune and two variations
+subtitle.es: Una melodía y dos variaciones
+composer: Tutti Academy
+collection: Studies
+about: First he walks through the village with the bread, one step to each beat. In bar 9 he goes round again, with two notes to each beat, and in bar 17 with a little turn at each door. Each time the notes of the tune are there, on the beat, in the same place.
+about.es: Primero recorre el pueblo con el pan, un paso en cada pulso. En el compás 9 da otra vuelta, con dos notas en cada pulso, y en el 17, con una reverencia en cada puerta. Las notas de la melodía están siempre ahí, en el pulso, en su mismo sitio.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9
